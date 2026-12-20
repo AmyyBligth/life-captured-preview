@@ -3,736 +3,428 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
 <title>Life Captured by I &amp; I · Ivan &amp; Irene, wedding &amp; proposal photographers in San Antonio, Texas</title>
-<meta name="description" content="Ivan &amp; Irene Cruz photograph weddings, proposals and engagements in San Antonio, Texas. 5.0 from 70 reviews on Zola &amp; Google. Weddings from $999.">
-<meta name="theme-color" content="#F7F3EC">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F7F3EC'/%3E%3Crect x='5' y='7' width='14' height='18' fill='%2316130E' transform='rotate(-6 12 16)'/%3E%3Crect x='13' y='6' width='14' height='18' fill='%23F7F3EC' stroke='%2316130E' stroke-width='1.4' transform='rotate(5 20 15)'/%3E%3Ctext x='16' y='22' font-family='Georgia' font-style='italic' font-size='13' fill='%23B08D57' text-anchor='middle'%3E%26%3C/text%3E%3C/svg%3E">
+<meta name="description" content="Unofficial preview concept. Ivan &amp; Irene Cruz photograph weddings, proposals and engagements in San Antonio, Texas. 5.0 from 70 reviews on Zola &amp; Google.">
+<meta name="theme-color" content="#111214">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111214'/%3E%3Cpath d='M4 4h24v15c-3 3-5-2-8 1s-5-2-8 1-5-2-8 1z' fill='%23F8F6F2' fill-opacity='.75'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@400;500&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="assets-v2/web/home-01.webp">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital@0;1&family=Karla:wght@400;500&display=swap" rel="stylesheet">
 <style>
-/* The Unbound Album — Life Captured by I & I (v2)
-   Signature: the stack that reshuffles on scroll. Photos never scale: transform:none on every img;
-   motion lives on wrappers (translate/rotate) and on clip-path masks. Continuous motion on purpose,
-   with no prefers-reduced-motion block (client order). */
+/* Life Captured v3 — "The Veil".
+   Material: tulle (fabric + light), not paper. One signature interaction: lift the veil.
+   Motion system: one cloth curve (--cloth), long durations; the only thing moving at rest is the veil
+   (hero veil + the gathered veil band at the top of every screen). Runs with prefers-reduced-motion on purpose.
+   Photos never scale: transform:none on every img; masks and fabric move, photos don't. */
 :root{
-  --porcelain:#F7F3EC; --ink:#16130E; --rose:#B3122E; --gold:#B08D57; --stone:#E5DCCB;
-  --ink-70:rgba(22,19,14,.7); --ink-12:rgba(22,19,14,.12); --paper:#FFFDF9;
-  --serif:"Cormorant Garamond","Cormorant",Garamond,"Times New Roman",serif;
-  --sans:"Jost","Futura","Century Gothic",system-ui,sans-serif;
-  --pad:clamp(20px,5vw,72px);
-  --expo:cubic-bezier(.16,1,.3,1);
-  --shadow:0 1px 2px rgba(22,19,14,.18),0 18px 40px -14px rgba(22,19,14,.38);
+  --tulle:#F8F6F2; --night:#111214; --graphite:#2A2A2C; --veil:#D9D6D0; --amber:#C98A3D;
+  --mute:#6B6A68;
+  --display:"Libre Caslon Display","Libre Caslon Text",Georgia,serif;
+  --text:"Libre Caslon Text",Georgia,serif;
+  --ui:"Karla",system-ui,sans-serif;
+  --cloth:cubic-bezier(.42,0,.18,1);
+  --pad:clamp(20px,5vw,80px);
 }
 *,*::before,*::after{box-sizing:border-box}
 html,body{margin:0;overflow-x:clip}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{
-  background:var(--porcelain);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.55;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .09 0 0 0 0 .07 0 0 0 0 .05 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--tulle);color:var(--graphite);font-family:var(--ui);font-size:17px;line-height:1.6}
 img{display:block;max-width:100%;height:auto;transform:none!important}
 a{color:inherit}
-button,input{font:inherit;color:inherit}
-:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
-.label{font-family:var(--sans);font-weight:500;font-size:11px;letter-spacing:.24em;text-transform:uppercase}
-.cap{font-family:var(--sans);font-size:12px;line-height:1.45;color:var(--ink-70);letter-spacing:.02em;margin-top:12px;max-width:34ch}
-.cap b{font-weight:500;color:var(--ink)}
-.disp{font-family:var(--serif);font-weight:300;line-height:.86;letter-spacing:-.02em;margin:0}
-.it{font-style:italic}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+h1,h2,h3{font-family:var(--display);font-weight:400;margin:0;letter-spacing:-.01em;line-height:.95}
 
-/* ---------- The print: the unit of design ---------- */
-.print{position:relative;margin:0}
-.print .drift{animation:drift var(--dt,8s) ease-in-out infinite alternate;animation-delay:var(--dd,0s)}
-.print .paper{
-  position:relative;background:var(--paper);padding:var(--bd,12px);box-shadow:var(--shadow);
-  rotate:var(--r,0deg);
-}
-.print .paper img{width:100%;background:var(--stone)}
-.print .folio{position:absolute;top:calc(var(--bd,12px)*.25 - 1px);right:var(--bd,12px);font-family:var(--sans);font-size:9px;letter-spacing:.2em;color:var(--gold);line-height:1}
-@keyframes drift{from{translate:0 -6px}to{translate:0 6px}}
-@keyframes drift-x{from{translate:-5px 4px}to{translate:5px -4px}}
-/* mask reveal, bottom to top — on the frame, never the photo */
-.js .reveal .paper{clip-path:inset(100% -40px -40px -40px);transition:clip-path 1.3s var(--expo) var(--rd,0s)}
-.js .reveal.in .paper{clip-path:inset(-40px -40px -40px -40px)}
-/* headline line reveal */
-.line{display:block;overflow:hidden;padding-bottom:.08em;margin-bottom:-.08em}
-.line>span{display:inline-block}
-.js .lines .line>span{translate:0 110%;transition:translate 1.2s var(--expo)}
-.js .lines.in .line>span{translate:0 0}
-.js .lines.in .line:nth-child(2)>span{transition-delay:.12s}
-.js .lines.in .line:nth-child(3)>span{transition-delay:.24s}
-.js .rise{opacity:0;translate:0 40px;transition:opacity 1s var(--expo),translate 1.1s var(--expo);transition-delay:var(--rd,0s)}
-.js .rise.in{opacity:1;translate:0 0}
+/* ---------- The gathered veil: fixed band, always swaying (motion at rest) ---------- */
+.band{position:fixed;top:0;left:0;right:0;height:78px;z-index:40;pointer-events:none}
+.band__cloth{position:absolute;inset:0;background:
+   repeating-linear-gradient(90deg,rgba(255,255,255,0) 0 14px,rgba(255,255,255,.35) 22px,rgba(255,255,255,0) 34px),
+   rgba(248,246,242,.72);
+   -webkit-backdrop-filter:blur(10px) saturate(.9);backdrop-filter:blur(10px) saturate(.9);
+   animation:folds 7s ease-in-out infinite alternate}
+.band__lace{position:absolute;inset:0;background:rgba(255,255,255,.85)}
+@keyframes folds{from{background-position:0 0,0 0,0 0}to{background-position:46px 0,0 0,0 0}}
+.nav{pointer-events:none;position:fixed;top:0;left:0;right:0;z-index:41;display:flex;justify-content:space-between;align-items:center;padding:14px var(--pad) 0;height:54px;color:var(--night)}
+.nav a{pointer-events:auto}
+.mark{display:flex;align-items:baseline;gap:8px;text-decoration:none}
+.mark b{font-family:var(--display);font-weight:400;font-size:21px;letter-spacing:-.01em}
+.mark i{font-family:var(--text);font-size:14px;color:var(--mute)}
+.nav__go{font-size:15px;text-decoration:none;display:inline-flex;gap:6px;align-items:center;overflow:hidden}
+.nav__go span{display:inline-block;transition:translate .6s var(--cloth)}
+.nav__go:hover span:last-child{translate:4px 0}
+.nav__go u{text-decoration:none;border-bottom:1px solid currentColor}
 
-/* ---------- Monogram ---------- */
-.mono{display:inline-block;width:38px;height:38px;flex:none}
-.mono .amp{transform-origin:20px 23px;animation:breathe 3.6s ease-in-out infinite}
-@keyframes breathe{0%,100%{opacity:.75;transform:scale(.94)}50%{opacity:1;transform:scale(1.06)}}
+/* ---------- Hero: the veil ---------- */
+.hero{position:relative;height:100svh;min-height:640px;max-height:1050px;background:var(--night);color:var(--tulle);overflow:hidden}
+.photo{position:absolute;inset:0}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.veil{position:absolute;inset:0;z-index:2;touch-action:pan-y;cursor:grab}
+.veil.dragging{cursor:grabbing}
+.veil__cloth{position:absolute;inset:0;
+  background:
+   repeating-linear-gradient(90deg,rgba(255,255,255,0) 0 18px,rgba(255,255,255,.26) 30px,rgba(255,255,255,0) 46px,rgba(255,255,255,.12) 70px,rgba(255,255,255,0) 92px),
+   url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='7'%3E%3Cpath d='M0 3.5L2 0h4l2 3.5L6 7H2z' fill='none' stroke='white' stroke-opacity='.35' stroke-width='.6'/%3E%3C/svg%3E"),
+   rgba(248,246,242,.34);
+  -webkit-backdrop-filter:blur(3.5px) brightness(1.08) saturate(.85);backdrop-filter:blur(3.5px) brightness(1.08) saturate(.85);
+  animation:folds 6s ease-in-out infinite alternate}
+.veil__lace{position:absolute;inset:0;background:
+   url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12'%3E%3Ccircle cx='6' cy='6' r='3.2' fill='none' stroke='white' stroke-opacity='.9' stroke-width='.8'/%3E%3C/svg%3E"),rgba(255,255,255,.5)}
+.handle{position:absolute;z-index:4;left:50%;translate:-50% 0;top:0;display:flex;flex-direction:column;align-items:center;gap:6px;background:none;border:0;padding:14px 22px;cursor:grab;touch-action:none;color:var(--night)}
+.handle__pull{width:44px;height:4px;border-radius:4px;background:currentColor;opacity:.75}
+.handle__txt{font-family:var(--text);font-style:italic;font-size:17px;white-space:nowrap;text-shadow:0 0 12px rgba(255,255,255,.9)}
+.hero.lifted .handle{color:var(--tulle)}
+.hero.lifted .handle__txt{text-shadow:0 1px 10px rgba(0,0,0,.6)}
+.shade{position:absolute;left:0;right:0;bottom:0;height:62%;z-index:3;pointer-events:none;background:linear-gradient(180deg,rgba(17,18,20,0) 0%,rgba(17,18,20,.55) 45%,rgba(17,18,20,.9) 100%)}
+.hero__copy{position:absolute;z-index:5;left:var(--pad);right:var(--pad);bottom:clamp(22px,4.5vh,48px);display:grid;grid-template-columns:1fr auto;align-items:end;gap:18px 40px}
+.hero h1{font-size:clamp(64px,10.5vw,168px);line-height:.86}
+.hero h1 em{font-family:var(--text);font-size:clamp(16px,1.8vw,24px);line-height:1.3;display:block;margin-top:16px;max-width:34ch;letter-spacing:0;color:rgba(248,246,242,.86)}
+.proof{display:flex;align-items:baseline;gap:10px;margin:18px 0 0;font-size:15px}
+.proof b{font-family:var(--display);font-weight:400;font-size:34px;line-height:1}
+.cta{display:inline-flex;align-items:center;gap:14px;background:var(--tulle);color:var(--night);text-decoration:none;padding:16px 24px;font-size:16px;font-weight:500;border:0;cursor:pointer;overflow:hidden;white-space:nowrap}
+.cta span{display:inline-block;transition:translate .7s var(--cloth)}
+.cta:hover span:first-child{translate:-3px 0}.cta:hover span:last-child{translate:5px 0}
+.cta--line{background:none;color:inherit;box-shadow:inset 0 0 0 1px currentColor}
+.alp-note{margin:16px 0 0;padding-left:10px;border-left:1px solid currentColor;font-size:12px;line-height:1.45;opacity:.82;max-width:62ch;grid-column:1/-1}
+.hero__cap{position:absolute;z-index:5;right:var(--pad);top:92px;margin:0;font-family:var(--text);font-style:italic;font-size:14px;color:rgba(248,246,242,.9);text-shadow:0 1px 8px rgba(0,0,0,.6);opacity:0;transition:opacity 1.2s var(--cloth)}
+.hero.lifted .hero__cap{opacity:1}
 
-/* ---------- S0 Cover ---------- */
-.cover{
-  position:fixed;inset:0;z-index:90;background:var(--porcelain);background-image:inherit;
-  display:grid;place-items:center;text-align:center;
-  animation:cover-open 1.2s var(--expo) 1.7s forwards;
-}
-.cover__in{display:grid;justify-items:center;gap:18px}
-.cover .print{width:min(34vw,150px)}
-.cover .paper{--bd:8px;clip-path:inset(100% -30px -30px -30px);animation:mask-up 1.1s var(--expo) .2s forwards}
-.cover__line{font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(26px,4vw,40px);margin:0;opacity:0;animation:fade-up .9s var(--expo) .7s forwards}
-.cover .label{color:var(--gold);opacity:0;animation:fade-up .9s var(--expo) .5s forwards}
-@keyframes mask-up{to{clip-path:inset(-30px -30px -30px -30px)}}
-@keyframes fade-up{from{opacity:0;translate:0 14px}to{opacity:1;translate:0 0}}
-@keyframes cover-open{to{translate:0 -100%;visibility:hidden}}
+/* ---------- The day, in order ---------- */
+.intro{padding:clamp(90px,12vw,170px) var(--pad) clamp(40px,6vw,80px);max-width:1180px;margin:0 auto}
+.intro p{font-family:var(--display);font-size:clamp(32px,4.4vw,64px);line-height:1.08;margin:0;color:var(--night)}
+.intro p span{color:var(--mute)}
+.moment{padding:clamp(50px,7vw,110px) var(--pad);max-width:1400px;margin:0 auto;display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(16px,2.4vw,36px);align-items:end}
+.when{grid-column:1/-1;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;border-top:1px solid var(--veil);padding-top:16px;margin-bottom:clamp(10px,2vw,24px)}
+.when span{font-family:var(--text);font-style:italic;color:var(--mute);font-size:15px}
+.when h2{font-size:clamp(44px,6.4vw,104px);color:var(--night)}
+figure{margin:0;position:relative}
+figcaption{font-size:13px;color:var(--mute);margin-top:10px;line-height:1.45}
+blockquote{margin:0}
+.ph{position:relative;overflow:hidden;background:var(--veil)}
+.js .ph::after{content:"";position:absolute;inset:0;background:rgba(248,246,242,.62);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);clip-path:inset(0 0 0 0);transition:clip-path 1.8s var(--cloth) var(--d,0s)}
+.js .ph.in::after{clip-path:inset(0 0 100% 0)}
+.words{font-family:var(--text);font-style:italic;font-size:clamp(22px,2.2vw,30px);line-height:1.3;color:var(--night);margin:0}
+.who{font-size:14px;margin-top:12px;color:var(--mute)}
+.who b{font-weight:500;color:var(--graphite)}
+.js .fade{opacity:0;transition:opacity 1.4s var(--cloth) var(--d,.25s)}
+.js .fade.in{opacity:1}
+/* one grid per moment, broken once on purpose */
+.m-q .a{grid-column:1/6}.m-q .b{grid-column:6/9;align-self:start}.m-q .c{grid-column:9/13}
+.m-q .note{grid-column:1/8;margin-top:clamp(10px,2vw,20px)}
+.m-p .a{grid-column:1/6}.m-p .b{grid-column:6/13}
+.m-v .a{grid-column:2/7}.m-v .t{grid-column:8/12;align-self:center}
+.m-f .a{grid-column:1/10}.m-f .t{grid-column:10/13}
+.m-t .a{grid-column:1/-1}.m-t .t{grid-column:7/13}
+.m-n .a{grid-column:1/8}.m-n .b{grid-column:8/12;align-self:start;margin-top:clamp(0px,6vw,90px)}
+.note p{margin:0;font-size:16px}
+.note a{text-decoration:none;border-bottom:1px solid currentColor}
+.also{padding:clamp(40px,6vw,80px) var(--pad) clamp(80px,10vw,140px);max-width:1400px;margin:0 auto;display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(16px,2.4vw,36px);align-items:center}
+.also p{grid-column:1/6;font-family:var(--display);font-size:clamp(28px,3vw,44px);line-height:1.1;margin:0;color:var(--night)}
+.also .a{grid-column:7/10}.also .b{grid-column:10/12}
 
-/* ---------- Nav ---------- */
-.nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px var(--pad);transition:background .4s,box-shadow .4s,color .4s;color:var(--porcelain)}
-.nav.solid{background:rgba(247,243,236,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:var(--ink);box-shadow:0 1px 0 var(--ink-12),0 10px 30px -20px rgba(22,19,14,.4)}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
-.brand__name{font-family:var(--serif);font-size:19px;line-height:1;white-space:nowrap}
-.brand__name i{color:var(--gold)}
-.nav__links{display:flex;gap:26px;align-items:center}
-.nav__links a{text-decoration:none;position:relative}
-.nav__links a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:1px;background:currentColor;scale:0 1;transform-origin:left;transition:scale .5s var(--expo)}
-.nav__links a:not(.btn):hover::after{scale:1 1}
-.progress{position:fixed;top:0;left:0;height:2px;width:100%;background:var(--gold);transform-origin:left;scale:0 1;z-index:60}
+/* ---------- Your date, in their light ---------- */
+.date{background:var(--night);color:var(--tulle);padding:clamp(90px,12vw,160px) var(--pad);position:relative;overflow:hidden}
+.date__in{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,6vw,100px)}
+.date h2{font-size:clamp(48px,7vw,112px);line-height:.92}
+.date h2 em{font-family:var(--text);color:var(--amber)}
+.date .lede{color:rgba(248,246,242,.78);max-width:44ch;margin:22px 0 0}
+.price{margin-top:clamp(30px,4vw,48px);border-top:1px solid rgba(248,246,242,.16);padding-top:20px}
+.price p{margin:0 0 8px}
+.price b{font-family:var(--display);font-weight:400;font-size:40px;color:var(--tulle);margin:0 6px}
+.price small{display:block;color:rgba(248,246,242,.6);font-size:13px}
+form{display:grid;gap:22px;min-width:0}
+.f label{display:block;font-size:14px;color:rgba(248,246,242,.7);margin-bottom:6px}
+.f input,.f select{width:100%;max-width:100%;background:transparent;border:0;border-bottom:1px solid rgba(248,246,242,.45);padding:10px 0;font-family:var(--display);font-size:24px;color:var(--tulle);border-radius:0;-webkit-appearance:none;appearance:none;min-height:50px;color-scheme:dark}
+.f select{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23F8F6F2'/%3E%3C/svg%3E") right 4px center no-repeat}
+.f select option{color:#111}
+.f input:focus,.f select:focus{outline:none;border-bottom-color:var(--amber)}
+.f .check{display:flex;gap:10px;align-items:center;font-size:14px;color:rgba(248,246,242,.7);margin:10px 0 0;cursor:pointer}
+.check input{accent-color:var(--amber);width:18px;height:18px;min-height:0}
+.light{position:relative}
+.sky{height:58px;position:relative;overflow:hidden;background:linear-gradient(180deg,#1b1d22 0%,#2b2a2e 60%,#3a2f25 100%);transition:background 1.6s var(--cloth)}
+.sky::before{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:rgba(248,246,242,.35)}
+.sun{position:absolute;left:50%;width:26px;height:26px;margin-left:-13px;border-radius:50%;background:radial-gradient(circle,#F3C27A 0%,var(--amber) 55%,rgba(201,138,61,0) 72%);bottom:-8px;animation:sunset 9s ease-in-out infinite alternate;transition:bottom 1.6s var(--cloth)}
+.sky.on{background:linear-gradient(180deg,#2a2530 0%,#7a4a2c 70%,#C98A3D 100%)}
+.sky.on .sun{bottom:12px}
+@keyframes sunset{from{translate:-40px 0}to{translate:40px 6px}}
+.light p{margin:12px 0 0;font-size:15px;color:rgba(248,246,242,.82)}
+.light p b{color:#F3C27A;font-weight:500}
+.msg{background:rgba(248,246,242,.06);border-left:1px solid var(--amber);padding:16px 18px;font-family:var(--text);font-size:17px;line-height:1.5;white-space:pre-wrap;margin:0;color:var(--tulle);overflow-wrap:anywhere}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.acts .cta[aria-disabled=true]{opacity:.4;pointer-events:none}
+.status{min-height:22px;font-size:14px;color:#F3C27A;margin:0}
+.howto{font-size:13px;color:rgba(248,246,242,.6);margin:0}
 
-/* ---------- Buttons ---------- */
-.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:0;text-decoration:none;font-family:var(--sans);font-weight:500;font-size:12px;letter-spacing:.2em;text-transform:uppercase;border:1px solid currentColor;cursor:pointer;background:none;position:relative;overflow:hidden;transition:translate .4s var(--expo),box-shadow .4s}
-.btn:hover{translate:0 -2px;box-shadow:0 12px 24px -14px rgba(22,19,14,.6)}
-.btn--rose{background:var(--rose);border-color:var(--rose);color:#fff}
-.btn--rose::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.28) 50%,transparent 70%);translate:-100% 0;animation:shine 4.5s ease-in-out infinite}
-@keyframes shine{0%,60%{translate:-100% 0}100%{translate:100% 0}}
-.btn--sm{padding:10px 16px;font-size:11px;white-space:nowrap}
-.btn .only-d{display:inline}
-.bob{display:inline-block;animation:bob 1.6s ease-in-out infinite}
-@keyframes bob{0%,100%{translate:0 -2px}50%{translate:0 3px}}
-
-/* ---------- S1 Hero ---------- */
-.hero{position:relative;height:100svh;min-height:620px;max-height:1100px;overflow:hidden;color:var(--porcelain);background:var(--ink)}
-.layer{position:absolute;inset:0;will-change:transform}
-.hero__bg picture{display:block;width:100%;height:100%}
-.hero__bg img{width:100%;height:100%;object-fit:cover;object-position:50% 35%}
-.hero__bg::after{content:"";position:absolute;inset:0;background:
-  linear-gradient(180deg,rgba(22,19,14,.45) 0%,rgba(22,19,14,0) 22%,rgba(22,19,14,0) 52%,rgba(22,19,14,.72) 100%),rgba(22,19,14,.2)}
-.only-m{display:none}
-.hero__bgcap{position:absolute;right:var(--pad);bottom:12px;font-size:10px;letter-spacing:.18em;text-transform:uppercase;opacity:.75}
-.hero__mid .print{position:absolute;right:9vw;top:15%;width:clamp(150px,22vw,320px);--r:-2deg}
-.hero__mid .paper{--bd:clamp(8px,1vw,13px)}
-.hero__mid .cap{color:rgba(247,243,236,.85);margin-top:10px}
-.hero__front{pointer-events:none}
-.hero__folio{position:absolute;left:var(--pad);top:max(84px,11vh);color:var(--porcelain)}
-.hero__folio span{color:var(--gold)}
-.hero h1{position:absolute;left:calc(var(--pad) - .04em);top:19%;margin:0;font-family:var(--serif);font-weight:300;line-height:.8}
-.hero h1 .w1{font-size:clamp(110px,18vw,300px);letter-spacing:-.03em;color:var(--porcelain);text-shadow:0 2px 30px rgba(22,19,14,.25)}
-.hero h1 .w2{font-size:clamp(84px,15vw,250px);font-style:italic;color:transparent;-webkit-text-stroke:1.5px var(--porcelain);padding-left:clamp(28px,16vw,260px);letter-spacing:-.01em}
-.hero h1 .line>span{animation:line-up 1.3s var(--expo) both}
-.hero h1 .line:nth-child(1)>span{animation-delay:2.25s}
-.hero h1 .line:nth-child(2)>span{animation-delay:2.42s}
-@keyframes line-up{from{translate:0 110%}to{translate:0 0}}
-.hero__foot{position:absolute;left:var(--pad);right:var(--pad);bottom:clamp(22px,5vh,48px);display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px 28px;pointer-events:auto;z-index:3}
-.proof{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
-.proof__num{font-family:var(--serif);font-size:44px;line-height:1}
-.proof__num .star{color:var(--rose);font-size:26px;margin-right:6px;display:inline-block;animation:twinkle 2.8s ease-in-out infinite}
-@keyframes twinkle{0%,100%{rotate:0deg}50%{rotate:72deg}}
-.proof__txt{font-size:13px;letter-spacing:.06em;opacity:.92}
-.hero__ctas{display:flex;gap:12px;flex-wrap:wrap}
-.hero__ctas .btn--ghost{color:var(--porcelain);border-color:rgba(247,243,236,.7)}
-.hero__intro{font-family:var(--serif);font-style:italic;font-size:22px;line-height:1.2;max-width:26ch;margin:0 0 14px}
-
-/* ---------- Sections ---------- */
-section{position:relative}
-.sec{padding:clamp(80px,12vw,170px) var(--pad)}
-.sec-head{display:flex;align-items:baseline;gap:16px;margin-bottom:clamp(30px,5vw,60px)}
-.sec-head .label{color:var(--gold)}
-.sec-head hr{flex:1;border:0;height:1px;background:var(--gold);opacity:.5;margin:0}
-
-/* S2 Manifesto */
-.manifesto{overflow:hidden}
-.manifesto .disp{font-size:clamp(64px,11.5vw,190px);font-style:italic;position:relative;z-index:3;text-shadow:0 0 18px rgba(247,243,236,.9),0 0 3px rgba(247,243,236,.9)}
-.manifesto .disp .l2{padding-left:clamp(0px,9vw,150px)}
-.manifesto .disp em{color:var(--rose);font-style:italic}
-.manifesto__print{position:absolute;z-index:4;width:clamp(130px,19vw,270px);right:4vw;top:52%;--r:3deg}
-.manifesto__print .paper{--bd:10px}
-.mf-stage{position:relative}
-.strip{position:absolute;left:calc(var(--pad)*-1);right:calc(var(--pad)*-1);top:calc(100% + 6px);z-index:1;overflow:hidden;opacity:.92;padding:20px 0}
-.strip__track{display:flex;gap:clamp(18px,3vw,40px);width:max-content;animation:strip 40s linear infinite}
-.strip__track:hover{animation-play-state:paused}
-.strip .print{width:clamp(110px,13vw,180px);flex:none}
-.strip .print:nth-child(odd){--r:-2.5deg}
-.strip .print:nth-child(even){--r:2deg;margin-top:22px}
-.strip .paper{--bd:7px;box-shadow:0 1px 2px rgba(22,19,14,.15),0 10px 20px -12px rgba(22,19,14,.4)}
-@keyframes strip{to{translate:-50% 0}}
-.manifesto__note{position:relative;z-index:3;max-width:46ch;margin:calc(clamp(110px,13vw,180px)*1.5 + 90px) 0 0 auto;font-size:17px}
-
-/* S3 Chapters */
-.chapters{background:var(--stone)}
-.chapters__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(36px,4vw,64px)}
-.stack{position:relative;aspect-ratio:1/1.02}
-.stack .print{position:absolute}
-.stack .under{top:0;left:4%;width:74%;--r:-1.5deg;z-index:1}
-.stack .under.tall{width:50%;left:8%}
-.stack .top{right:0;bottom:6%;width:84%;--r:1deg;z-index:2}
-.stack .paper{--bd:11px}
-.shuffle{will-change:transform}
-.chapter__meta{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--ink-12);padding-top:14px;margin-top:8px;gap:12px}
-.chapter__meta h3{font-family:var(--serif);font-weight:300;font-size:clamp(34px,3.4vw,48px);margin:0;line-height:1}
-.chapter__meta h3 i{font-size:.55em;color:var(--gold);margin-right:8px;font-style:italic}
-.price{font-family:var(--sans);font-size:12px;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap}
-.price strong{color:var(--rose);font-weight:500}
-.also{margin-top:clamp(56px,7vw,96px);display:flex;align-items:center;gap:22px;flex-wrap:wrap;border-top:1px solid var(--ink-12);padding-top:26px}
-.also p{margin:0;font-family:var(--serif);font-style:italic;font-size:26px}
-.also .print{width:96px}
-.also .print:nth-of-type(2){--r:-3deg}
-.also .print:nth-of-type(3){--r:2.5deg;margin-left:-26px;margin-top:20px}
-.also .paper{--bd:6px}
-
-/* S4 Light table */
-.table__wrap{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(30px,5vw,80px);max-width:1180px;margin:0 auto}
-.col-b{padding-top:clamp(120px,16vw,240px)}
-.lt .print{margin-bottom:clamp(-60px,-3vw,-20px);position:relative}
-.lt .cap{display:inline-block;background:var(--paper);padding:7px 10px;box-shadow:0 1px 2px rgba(22,19,14,.15),0 8px 18px -10px rgba(22,19,14,.35);margin-top:-6px;margin-left:16px;position:relative;rotate:-1deg}
-.lt .paper{--bd:13px}
-.lt .p1{width:92%;--r:-1.6deg;z-index:5}
-.lt .p2{width:100%;--r:1.2deg;margin-left:-14%;z-index:6}
-.lt .p3{width:68%;--r:-2deg;margin-left:22%;margin-top:30px;z-index:4}
-.lt .p4{width:74%;--r:2deg;margin-left:6%;z-index:5}
-.lt .p5{width:86%;--r:-1deg;margin-left:12%;margin-top:-10px;z-index:3}
-.lt__title{font-size:clamp(56px,9vw,150px);margin-bottom:clamp(20px,4vw,40px)}
-.lt__title .o{color:transparent;-webkit-text-stroke:1.2px var(--ink)}
-
-/* S5 Proposal story */
-.story{background:var(--porcelain)}
-.story__intro{max-width:780px}
-.story__intro .disp{font-size:clamp(54px,8vw,124px)}
-.story__intro p{max-width:48ch;font-size:17px}
-.acts{position:relative;margin-top:clamp(60px,8vw,110px);display:grid;gap:clamp(70px,10vw,150px)}
-.thread{position:absolute;left:50%;top:0;bottom:0;width:1px;background:var(--gold);transform-origin:top;scale:1 0}
-.act{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,100px);align-items:center;position:relative}
-.act .print .paper{--bd:13px}
-.act__txt .label{color:var(--gold)}
-.act__txt h3{font-family:var(--serif);font-weight:300;font-style:italic;font-size:clamp(40px,5vw,78px);line-height:.95;margin:12px 0 0}
-.act:nth-child(2) .print{--r:-1.5deg}
-.act:nth-child(3) .print{--r:1.5deg;order:2}
-.act:nth-child(3) .act__txt{order:1;text-align:right;justify-self:end}
-.act:nth-child(4) .print{--r:-1deg}
-.act--port .print{width:min(100%,420px);justify-self:center}
-.act__dot{position:absolute;left:50%;top:50%;width:11px;height:11px;margin:-5px 0 0 -5px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 6px var(--porcelain);animation:pulse 2.4s ease-in-out infinite}
-@keyframes pulse{0%,100%{box-shadow:0 0 0 6px var(--porcelain),0 0 0 7px rgba(176,141,87,.6)}50%{box-shadow:0 0 0 6px var(--porcelain),0 0 0 16px rgba(176,141,87,0)}}
-
-/* S6 Proof */
-.proofsec{background:var(--ink);color:var(--porcelain);overflow:hidden}
-.proofsec .sec-head .label{color:var(--gold)}
-.big{display:grid;grid-template-columns:auto 1fr;gap:clamp(20px,4vw,60px);align-items:end}
-.big__num{font-family:var(--serif);font-weight:300;font-size:clamp(150px,26vw,400px);line-height:.75;letter-spacing:-.04em}
-.big__side p{margin:0}
-.big__side .s1{font-family:var(--serif);font-style:italic;font-size:clamp(30px,3.6vw,52px);line-height:1}
-.big__side .s2{margin-top:16px;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--stone)}
-.big__side .s2 b{color:#fff;font-weight:500}
-.quotes{display:grid;grid-template-columns:1fr 1fr 1fr;gap:clamp(28px,4vw,56px);margin-top:clamp(60px,8vw,110px);border-top:1px solid rgba(247,243,236,.18);padding-top:clamp(30px,4vw,50px)}
-.quotes blockquote{margin:0}
-.quotes p{font-family:var(--serif);font-style:italic;font-size:clamp(24px,2.3vw,32px);line-height:1.15;margin:0}
-.quotes cite{display:block;font-style:normal;margin-top:16px;font-size:12px;letter-spacing:.08em;color:rgba(247,243,236,.7)}
-.quotes cite b{color:var(--gold);font-weight:500;letter-spacing:.2em;text-transform:uppercase;font-size:11px;display:block;margin-bottom:4px}
-.proofsec .print{position:absolute;width:clamp(110px,14vw,200px);right:var(--pad);top:clamp(70px,9vw,130px);--r:4deg}
-.proofsec .paper{--bd:9px}
-
-/* S7 Collections */
-.ledger{max-width:1000px;margin:0 auto}
-.ledger__title{font-size:clamp(54px,8vw,120px);margin-bottom:clamp(30px,4vw,50px)}
-.row{display:grid;grid-template-columns:70px 1fr auto;align-items:baseline;gap:16px;padding:22px 0;border-bottom:1px solid var(--stone);position:relative}
-.row::after{content:"";position:absolute;left:0;bottom:-1px;height:1px;width:100%;background:var(--rose);scale:0 1;transform-origin:left;transition:scale .7s var(--expo)}
-.row:hover::after{scale:1 1}
-.row .n{font-family:var(--sans);font-size:11px;letter-spacing:.2em;color:var(--gold)}
-.row h3{margin:0;font-family:var(--serif);font-weight:300;font-size:clamp(28px,3.4vw,44px);line-height:1}
-.row .v{font-size:13px;letter-spacing:.16em;text-transform:uppercase}
-.row .v strong{font-family:var(--serif);font-size:30px;letter-spacing:0;text-transform:none;color:var(--rose);font-weight:400}
-.ledger__note{margin-top:22px;font-size:13px;color:var(--ink-70)}
-
-/* S8 About */
-.about{background:var(--stone)}
-.about__grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(40px,7vw,120px);align-items:center;max-width:1180px;margin:0 auto}
-.about .print{width:min(100%,360px);--r:-2deg;justify-self:center}
-.about .disp{font-size:clamp(56px,8vw,130px)}
-.about p{font-size:18px;max-width:46ch}
-
-/* S9 Inquiry */
-.inquiry{background:var(--porcelain)}
-.inq{max-width:760px;margin:0 auto}
-.inq__title{font-size:clamp(58px,9vw,140px)}
-.inq__title .it{color:var(--rose)}
-.steps{display:flex;gap:18px;align-items:center;margin:clamp(30px,4vw,48px) 0 10px;font-family:var(--sans);font-size:12px;letter-spacing:.24em}
-.steps span{color:rgba(22,19,14,.35);transition:color .4s}
-.steps span.on{color:var(--ink)}
-.steps span.done{color:var(--gold)}
-.bar{height:1px;background:var(--stone);position:relative;margin-bottom:34px}
-.bar i{position:absolute;inset:0;background:var(--rose);transform-origin:left;scale:.333 1;transition:scale .8s var(--expo)}
-.step{display:none}
-.step.on{display:block;animation:fade-up .7s var(--expo)}
-.step legend,.step .q{font-family:var(--serif);font-size:clamp(30px,4vw,46px);font-weight:300;line-height:1.05;margin:0 0 22px;padding:0}
-fieldset{border:0;margin:0;padding:0;min-width:0}
-.field{display:block;margin-bottom:20px}
-.field span{display:block;margin-bottom:8px}
-.field input[type=date],.field input[type=text]{width:100%;max-width:100%;padding:14px 0;border:0;border-bottom:1px solid var(--ink);background:transparent;font-size:20px;font-family:var(--serif);border-radius:0;-webkit-appearance:none;appearance:none;min-height:52px}
-.field input:focus{outline:none;border-bottom-color:var(--rose)}
-.check{display:flex;gap:10px;align-items:center;font-size:14px;color:var(--ink-70);cursor:pointer}
-.check input{accent-color:var(--rose);width:18px;height:18px}
-.chips{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.chip{position:relative}
-.chip input{position:absolute;opacity:0;pointer-events:none}
-.chip label{display:flex;justify-content:space-between;align-items:center;padding:20px 18px;border:1px solid var(--ink-12);background:var(--paper);cursor:pointer;font-family:var(--serif);font-size:24px;transition:translate .35s var(--expo),box-shadow .35s,border-color .35s;box-shadow:0 1px 2px rgba(22,19,14,.08)}
-.chip label i{font-style:normal;color:var(--rose);opacity:0;scale:.3;transition:opacity .3s,scale .45s var(--expo);font-family:var(--sans);font-size:16px}
-.chip input:checked+label{border-color:var(--ink);translate:0 -3px;box-shadow:var(--shadow);rotate:-.6deg}
-.chip input:checked+label i{opacity:1;scale:1}
-.chip input:focus-visible+label{outline:2px solid var(--rose);outline-offset:3px}
-.nav-btns{display:flex;justify-content:space-between;gap:12px;margin-top:30px}
-.btn[disabled]{opacity:.35;cursor:not-allowed;translate:none;box-shadow:none}
-.result{display:none}
-.result.on{display:block;animation:fade-up .7s var(--expo)}
-.msg{background:var(--paper);padding:22px;box-shadow:var(--shadow);rotate:-.5deg;margin:0 0 24px;font-family:var(--serif);font-size:20px;line-height:1.4;white-space:pre-wrap}
-.result .btns{display:flex;flex-wrap:wrap;gap:12px}
-.result .btn--rose{animation:ring 2s ease-out infinite}
-@keyframes ring{0%{box-shadow:0 0 0 0 rgba(179,18,46,.45)}100%{box-shadow:0 0 0 16px rgba(179,18,46,0)}}
-.copied{font-size:13px;color:var(--gold);margin-top:12px;min-height:20px}
-.howto{font-size:13px;color:var(--ink-70);margin-top:16px;max-width:52ch}
-
-/* Footer */
-.foot{background:var(--ink);color:var(--porcelain);padding:clamp(60px,8vw,100px) var(--pad) 40px}
-.foot__folio{font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(40px,7vw,100px);line-height:1;margin:0 0 30px}
-.foot__folio span{color:var(--gold)}
-.foot__row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;border-top:1px solid rgba(247,243,236,.16);padding-top:24px;font-size:13px}
-.foot__row a{text-decoration:none;border-bottom:1px solid rgba(247,243,236,.4)}
+.foot{background:var(--night);color:rgba(248,246,242,.7);padding:0 var(--pad) 40px;font-size:13px}
+.foot__in{max-width:1180px;margin:0 auto;border-top:1px solid rgba(248,246,242,.14);padding-top:22px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px}
+.foot a{color:var(--tulle);text-decoration:none;border-bottom:1px solid rgba(248,246,242,.4)}
 
 /* ---------- Mobile ---------- */
 @media (max-width:820px){
-  .nav__links a:not(.btn){display:none}
-  .brand__name{font-size:17px}
-  .hero{min-height:600px}
-  .only-d,.btn .only-d{display:none}.hero__mid .only-m{display:block}
-  .hero__bg img{object-position:50% 30%}
-  .hero__mid .print{right:5vw;top:max(250px,31%);width:60vw;--r:-2deg}
-  .hero h1{top:15%}
-  .hero h1 .w1{font-size:31vw}
-  .hero h1 .w2{font-size:22vw;padding-left:6vw}
-  .hero__folio{top:76px}
-  .hero__intro{font-size:19px}
-  .proof__num{font-size:38px}
-  .hero__ctas{width:100%}
-  .hero__ctas .btn{flex:1 1 auto;justify-content:center;padding:14px 14px}
-  .hero__bgcap{display:none}
-  .manifesto__print{top:52%;right:-2vw;width:36vw}
-  .manifesto__note{margin:200px 0 0;font-size:16px}
-  .manifesto .disp .l2{padding-left:0}
-  .chapters__grid{grid-template-columns:1fr;gap:64px}
-  .stack .top{right:5%;width:80%}
-  .stack .under{left:2%}
-  .table__wrap{grid-template-columns:1fr}
-  .col-b{padding-top:0}
-  .lt .print{margin-bottom:0}
-  .lt .print+.print,.col-b .print:first-child{margin-top:-16vw}
-  .lt .p1{z-index:9}.lt .p3{z-index:8}.lt .p2{z-index:7}.lt .p4{z-index:6}.lt .p5{z-index:5}
-  .lt .p1{width:86%}
-  .lt .p2{width:92%;margin-left:8%}
-  .lt .p3{width:70%;margin-left:4%}
-  .lt .p4{width:72%;margin-left:28%}
-  .lt .p5{width:90%;margin-left:0}
-  .col-b{margin-top:0}
-  .thread{left:14px}
-  .act{grid-template-columns:1fr;gap:22px;padding-left:34px}
-  .act__dot{left:14px;top:0;margin-top:6px}
-  .act:nth-child(3) .print{order:0}
-  .act:nth-child(3) .act__txt{order:1;text-align:left;justify-self:start}
-  .act--port .print{width:82%;justify-self:start}
-  .big{grid-template-columns:1fr}
-  .big__num{font-size:46vw;line-height:.8}
-  .big{gap:28px}
-  .quotes{grid-template-columns:1fr}
-  .proofsec .print{width:28vw;top:60px}
-  .row{grid-template-columns:44px 1fr;row-gap:6px}
-  .row .v{grid-column:2}
-  .about__grid{grid-template-columns:1fr}
-  .about .print{width:62%}
-  .chips{grid-template-columns:1fr}
-  .chip label{padding:16px;font-size:22px}
-  .result .btns .btn{flex:1 1 100%;justify-content:center}
+  .band{height:70px}
+  .nav{height:50px;padding-top:10px}
+  .mark i{display:none}
+  .hero{height:auto;min-height:0;max-height:none}
+  .photo{position:relative;aspect-ratio:2/3}
+  .shade{top:calc(100vw*1.5 - 320px);bottom:auto;height:320px;background:linear-gradient(180deg,rgba(17,18,20,0),rgba(17,18,20,.86) 72%,var(--night))}
+  .hero__copy{position:relative;left:auto;right:auto;bottom:auto;margin:-220px var(--pad) 0;padding-bottom:24px;grid-template-columns:1fr;gap:16px}
+  .hero h1{font-size:clamp(54px,16vw,80px)}
+  .hero h1 em{font-size:16px;margin-top:10px;line-height:1.3}
+  .proof{margin-top:10px}.proof b{font-size:30px}
+  .hero__copy .cta{width:100%;justify-content:space-between}
+  .alp-note{margin-top:0}
+  .hero__cap{top:76px}
+  .moment,.also{grid-template-columns:1fr;gap:18px}
+  .moment>*,.also>*{grid-column:1/-1!important;margin-top:0!important}
+  .m-q .b{width:72%;justify-self:end}
+  .m-p .a{width:78%}
+  .m-n .b{width:70%;justify-self:end}
+  .also .b{width:60%}
+  .date__in{grid-template-columns:1fr}
+  .f input,.f select{font-size:22px}
+  .acts .cta{flex:1 1 100%;justify-content:space-between}
 }
-@media (max-width:820px) and (max-height:700px){.hero__intro{display:none}}
 </style>
 </head>
 <body>
-<div class="progress" aria-hidden="true"></div>
-
-<!-- S0 · Cover: the album opens on its own, no click -->
-<div class="cover" aria-hidden="true">
-  <div class="cover__in">
-    <span class="label">Nº 00</span>
-    <figure class="print"><div class="paper"><img src="assets-v2/web/home-15.webp" width="760" height="1141" alt=""></div></figure>
-    <p class="cover__line">an album, unbound</p>
-  </div>
-</div>
-
-<header class="nav" id="nav">
-  <a class="brand" href="#top" aria-label="Life Captured by I &amp; I, home">
-    <svg class="mono" viewBox="0 0 40 40" aria-hidden="true">
-      <rect x="4" y="8" width="18" height="24" fill="currentColor" transform="rotate(-7 13 20)"/>
-      <rect x="16" y="6" width="18" height="24" fill="#F7F3EC" stroke="currentColor" stroke-width="1.2" transform="rotate(5 25 18)"/>
-      <text class="amp" x="20" y="29" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-style="italic" font-size="22" fill="#B08D57">&amp;</text>
-    </svg>
-    <span class="brand__name">Life Captured <i>by I&amp;I</i></span>
-  </a>
-  <nav class="nav__links" aria-label="Sections">
-    <a href="#chapters" class="label">Chapters</a>
-    <a href="#proposal" class="label">Proposals</a>
-    <a href="#collections" class="label">Collections</a>
-    <a href="#inquiry" class="btn btn--sm btn--rose"><span class="only-d">Check your&nbsp;</span>date</a>
-  </nav>
+<div class="band" aria-hidden="true"><div class="band__cloth" id="bandCloth"></div><div class="band__lace" id="bandLace"></div></div>
+<header class="nav">
+  <a class="mark" href="#top"><b>Life Captured</b><i>by I&amp;I</i></a>
+  <a class="nav__go" href="#date"><span><u>Your date</u></span><span aria-hidden="true">→</span></a>
 </header>
 
 <main id="top">
-<!-- S1 · Hero: three layers -->
-<section class="hero" aria-label="Life Captured by I &amp; I">
-  <div class="layer hero__bg" data-par="0.7">
-    <picture><source media="(max-width:820px)" srcset="assets-v2/web/home-15.webp" width="760" height="1141"><img src="assets-v2/web/home-01.webp" width="1500" height="1000" alt="" fetchpriority="high"></picture>
+<!-- Hero: the photo under a veil. Lift it (drag the hem up, tap the handle, or just scroll). -->
+<section class="hero" id="hero" aria-label="Life Captured by I &amp; I">
+  <div class="photo">
+    <picture>
+      <source media="(max-width:820px)" srcset="assets-v2/web/home-15.webp" width="760" height="1141">
+      <img src="assets-v2/web/home-08-1500.webp" width="1500" height="1000" alt="A couple kissing beneath her veil" fetchpriority="high">
+    </picture>
+    <div class="veil" id="veil" aria-hidden="true"><div class="veil__cloth" id="veilCloth"></div><div class="veil__lace" id="veilLace"></div></div>
+    <button class="handle" id="handle" type="button" aria-label="Lift the veil"><span class="handle__pull"></span><span class="handle__txt" id="handleTxt">Lift the veil</span></button>
+    <p class="hero__cap"><span class="cap-d">Marisol &amp; Herbert, beneath the veil.</span><span class="cap-m">Salma &amp; Nicholas.</span></p>
   </div>
-  <div class="layer hero__mid" data-par="0.4">
-    <figure class="print only-d"><div class="drift" style="--dt:8s"><div class="paper"><img src="assets-v2/web/home-15.webp" width="760" height="1141" alt="Salma and Nicholas on their wedding day, photographed from below, veil and tuxedo"><span class="folio">01</span></div>
-      <figcaption class="cap">Salma &amp; Nicholas, the wedding.</figcaption></div></figure>
-    <figure class="print only-m"><div class="drift" style="--dt:8s"><div class="paper"><img src="assets-v2/web/home-01.webp" width="1500" height="1000" loading="lazy" alt="Kevin and Raquel laughing as they raise their glasses in a wedding toast"><span class="folio">01</span></div>
-      <figcaption class="cap">Kevin &amp; Raquel, the toast.</figcaption></div></figure>
-  </div>
-  <div class="layer hero__front">
-    <p class="hero__folio label">Nº 01 <span>—</span> San Antonio, Texas</p>
-    <h1><span class="line w1"><span>LIFE</span></span><span class="line w2"><span>captured</span></span><span class="sr"> by I &amp; I, Ivan and Irene Cruz, wedding photographers in San Antonio, Texas</span></h1>
-  </div>
-  <span class="hero__bgcap">Behind: Kevin &amp; Raquel, the toast</span>
-  <div class="hero__foot">
+  <div class="shade"></div>
+  <div class="hero__copy">
     <div>
-      <p class="hero__intro">Weddings &amp; proposals, by Ivan &amp; Irene. Two shooters, one story.</p>
-      <div class="proof"><span class="proof__num"><span class="star" aria-hidden="true">★</span>5.0</span><span class="proof__txt">70 reviews · Zola &amp; Google</span></div>
+      <h1>Life Captured<em>by Ivan &amp; Irene · weddings &amp; proposals in San Antonio, Texas</em></h1>
+      <p class="proof"><b>5.0</b><span>from 70 reviews on Zola &amp; Google</span></p>
     </div>
-    <div class="hero__ctas">
-      <a class="btn btn--rose" href="#inquiry">Check your date <span class="bob" aria-hidden="true">↓</span></a>
-      <a class="btn btn--ghost" href="https://ig.me/m/lifecapturedbyii" target="_blank" rel="noopener">DM @lifecapturedbyii</a>
-    </div>
+    <a class="cta" href="#date"><span>Check your date</span><span aria-hidden="true">→</span></a>
+    <p class="alp-note">Unofficial preview concept — made by Amity Luna Studio to show Life Captured by I &amp; I what's possible. Not the business's official website.</p>
   </div>
 </section>
 
-<!-- S2 · Manifesto -->
-<section class="sec manifesto" aria-label="Manifesto">
-  <div class="sec-head rise"><span class="label">Nº 02 — The album</span><hr></div>
-  <div class="mf-stage">
-  <h2 class="disp lines"><span class="line"><span>Two hearts.</span></span><span class="line l2"><span>Every <em>layer</em></span></span><span class="line l2"><span>of the day.</span></span></h2>
-  <figure class="print manifesto__print reveal" data-p="0.10"><div class="drift" style="--dt:7s;--dd:-2s"><div class="paper"><img src="assets-v2/web/home-03.webp" width="1100" height="733" loading="lazy" decoding="async" alt="Petra and David forehead to forehead, eyes closed"><span class="folio">02</span></div></div></figure>
-  <div class="strip" aria-hidden="true">
-    <div class="strip__track">
-      <figure class="print"><div class="paper"><img src="assets-v2/web/home-02.webp" width="1100" height="733" loading="lazy" decoding="async" alt=""></div></figure>
-      <figure class="print"><div class="paper"><img src="assets-v2/web/home-13.webp" width="1100" height="733" loading="lazy" decoding="async" alt=""></div></figure>
-      <figure class="print"><div class="paper"><img src="assets-v2/web/proposal-05.webp" width="760" height="1140" loading="lazy" decoding="async" alt=""></div></figure>
-      <figure class="print"><div class="paper"><img src="assets-v2/web/home-02.webp" width="1100" height="733" loading="lazy" decoding="async" alt=""></div></figure>
-      <figure class="print"><div class="paper"><img src="assets-v2/web/home-13.webp" width="1100" height="733" loading="lazy" decoding="async" alt=""></div></figure>
-      <figure class="print"><div class="paper"><img src="assets-v2/web/proposal-05.webp" width="760" height="1140" loading="lazy" decoding="async" alt=""></div></figure>
-      <figure class="print"><div class="paper"><img src="assets-v2/web/home-02.webp" width="1100" height="733" loading="lazy" decoding="async" alt=""></div></figure>
-      <figure class="print"><div class="paper"><img src="assets-v2/web/home-13.webp" width="1100" height="733" loading="lazy" decoding="async" alt=""></div></figure>
-      <figure class="print"><div class="paper"><img src="assets-v2/web/proposal-05.webp" width="760" height="1140" loading="lazy" decoding="async" alt=""></div></figure>
-      <figure class="print"><div class="paper"><img src="assets-v2/web/home-02.webp" width="1100" height="733" loading="lazy" decoding="async" alt=""></div></figure>
-      <figure class="print"><div class="paper"><img src="assets-v2/web/home-13.webp" width="1100" height="733" loading="lazy" decoding="async" alt=""></div></figure>
-      <figure class="print"><div class="paper"><img src="assets-v2/web/proposal-05.webp" width="760" height="1140" loading="lazy" decoding="async" alt=""></div></figure>
-    </div>
-  </div>
-  </div>
-  <p class="manifesto__note rise">An album is never one picture. It is the toast, the veil, the hand that shakes before the ring. Ivan &amp; Irene photograph every layer of it, from two angles at once, and hand it back to you whole.</p>
+<section class="intro" aria-label="About">
+  <p class="fade">Two photographers, one day. <span>Ivan &amp; Irene Cruz follow it in order, from the question to the last dance.</span></p>
 </section>
 
-<!-- S3 · Chapters: the stack that reshuffles on scroll (signature) -->
-<section class="sec chapters" id="chapters" aria-label="Chapters">
-  <div class="sec-head rise"><span class="label">Nº 03 — Chapters</span><hr></div>
-  <div class="chapters__grid">
-    <article class="chapter">
-      <div class="stack" data-stack>
-        <figure class="print under reveal"><div class="shuffle" data-s="under"><div class="drift" style="--dt:9s"><div class="paper"><img src="assets-v2/web/home-01.webp" width="1500" height="1000" loading="lazy" decoding="async" alt="Kevin and Raquel's wedding toast"></div></div></div></figure>
-        <figure class="print top reveal" style="--rd:.15s"><div class="shuffle" data-s="top"><div class="drift" style="--dt:7.5s;--dd:-3s"><div class="paper"><img src="assets-v2/web/home-13.webp" width="1100" height="733" loading="lazy" decoding="async" alt="A couple at night holding a bouquet of red heart balloons"><span class="folio">I</span></div></div></div></figure>
-      </div>
-      <div class="chapter__meta"><h3><i>I.</i>Weddings</h3><span class="price">from <strong>$999</strong></span></div>
-    </article>
-    <article class="chapter">
-      <div class="stack" data-stack>
-        <figure class="print under reveal"><div class="shuffle" data-s="under"><div class="drift" style="--dt:8.5s;--dd:-1s"><div class="paper"><img src="assets-v2/web/proposal-01.webp" width="1100" height="733" loading="lazy" decoding="async" alt="He hides the ring box behind her and signals shh, under an arch of pink roses"></div></div></div></figure>
-        <figure class="print top reveal" style="--rd:.15s"><div class="shuffle" data-s="top"><div class="drift" style="--dt:7s;--dd:-4s"><div class="paper"><img src="assets-v2/web/proposal-07.webp" width="1100" height="733" loading="lazy" decoding="async" alt="Letter tiles spelling SHE SAID YES around an engagement ring on red glitter"><span class="folio">II</span></div></div></div></figure>
-      </div>
-      <div class="chapter__meta"><h3><i>II.</i>Proposals</h3><span class="price">Ask us</span></div>
-    </article>
-    <article class="chapter">
-      <div class="stack" data-stack>
-        <figure class="print under tall reveal"><div class="shuffle" data-s="under"><div class="drift" style="--dt:9s;--dd:-2s"><div class="paper"><img src="assets-v2/web/home-12.webp" width="760" height="1139" loading="lazy" decoding="async" alt="A couple embracing under a weathered stone mission arch"></div></div></div></figure>
-        <figure class="print top reveal" style="--rd:.15s"><div class="shuffle" data-s="top"><div class="drift" style="--dt:8s;--dd:-5s"><div class="paper"><img src="assets-v2/web/home-02.webp" width="1100" height="733" loading="lazy" decoding="async" alt="A couple walking together framed by green leaves"><span class="folio">III</span></div></div></div></figure>
-      </div>
-      <div class="chapter__meta"><h3><i>III.</i>Engagements</h3><span class="price">Ask us</span></div>
-    </article>
-  </div>
-  <div class="also rise">
-    <p>Also: maternity · family · branding</p>
-    <figure class="print"><div class="drift" style="--dt:7s"><div class="paper"><img src="assets-v2/web/home-09.webp" width="1100" height="733" loading="lazy" decoding="async" alt="A maternity session in a red dress in a field"></div></div></figure>
-    <figure class="print"><div class="drift" style="--dt:8s;--dd:-3s"><div class="paper"><img src="assets-v2/web/home-06.webp" width="760" height="1139" loading="lazy" decoding="async" alt="A family walking with their toddler in golden backlight"></div></div></figure>
-  </div>
+<!-- The question (Mark & Dayana's proposal, their public Pixieset gallery) -->
+<section class="moment m-q" aria-labelledby="q">
+  <div class="when"><span>Before</span><h2 id="q">The question</h2></div>
+  <figure class="a"><div class="ph"><img src="assets-v2/web/proposal-01.webp" width="1100" height="733" loading="lazy" decoding="async" alt="Mark hides the ring box behind Dayana and signals shh, under an arch of pink roses"></div><figcaption>He had the ring. She had no idea.</figcaption></figure>
+  <figure class="b"><div class="ph" style="--d:.15s"><img src="assets-v2/web/proposal-06.webp" width="760" height="1140" loading="lazy" decoding="async" alt="Mark down on one knee in front of Dayana"></div><figcaption>One knee.</figcaption></figure>
+  <figure class="c"><div class="ph" style="--d:.3s"><img src="assets-v2/web/proposal-07.webp" width="1100" height="733" loading="lazy" decoding="async" alt="Letter tiles spelling SHE SAID YES around the engagement ring"></div><figcaption>Mark &amp; Dayana, the proposal.</figcaption></figure>
+  <div class="note fade"><p>They photograph proposals whole, from the hidden ring box on. <a href="mark-dayana/">See Mark &amp; Dayana's proposal as a memory site →</a></p></div>
 </section>
 
-<!-- S4 · The light table -->
-<section class="sec lt" aria-label="Portfolio">
-  <div class="sec-head rise"><span class="label">Nº 04 — The light table</span><hr></div>
-  <h2 class="disp lt__title lines"><span class="line"><span>Prints, <span class="it o">loose</span></span></span><span class="line"><span class="it">on the table.</span></span></h2>
-  <div class="table__wrap">
-    <div class="col-a">
-      <figure class="print p1 reveal" data-p="0.06"><div class="drift" style="--dt:8.5s"><div class="paper"><img src="assets-v2/web/home-12.webp" width="760" height="1139" loading="lazy" decoding="async" alt="A couple under the stone mission arches of San Antonio"><span class="folio">Pl. 01</span></div>
-        <figcaption class="cap"><b>Pl. 01</b> — Under the mission arches. San Antonio, Texas.</figcaption></div></figure>
-      <figure class="print p3 reveal" data-p="-0.05" style="--rd:.1s"><div class="drift" style="--dt:7s;--dd:-2s"><div class="paper"><img src="assets-v2/web/home-04.webp" width="760" height="1139" loading="lazy" decoding="async" alt="A man in a tuxedo holds a burning rose toward a woman in a red dress"><span class="folio">Pl. 03</span></div>
-        <figcaption class="cap"><b>Pl. 03</b> — A rose on fire, after dark.</figcaption></div></figure>
-    </div>
-    <div class="col-b">
-      <figure class="print p2 reveal" data-p="-0.07"><div class="drift" style="--dt:9s;--dd:-4s"><div class="paper"><img src="assets-v2/web/home-08.webp" width="1100" height="733" loading="lazy" decoding="async" alt="Black and white: Marisol and Herbert kiss beneath her veil"><span class="folio">Pl. 02</span></div>
-        <figcaption class="cap"><b>Pl. 02</b> — Marisol &amp; Herbert, beneath the veil.</figcaption></div></figure>
-      <figure class="print p4 reveal" data-p="0.05" style="--rd:.1s"><div class="drift" style="--dt:7.5s;--dd:-1s"><div class="paper"><img src="assets-v2/web/proposal-03.webp" width="760" height="1140" loading="lazy" decoding="async" alt="Mark, in a black cowboy hat, kisses Dayana's hand"><span class="folio">Pl. 04</span></div>
-        <figcaption class="cap"><b>Pl. 04</b> — Mark &amp; Dayana, the proposal.</figcaption></div></figure>
-      <figure class="print p5 reveal" data-p="-0.04" style="--rd:.15s"><div class="drift" style="--dt:8s;--dd:-5s"><div class="paper"><img src="assets-v2/web/home-03.webp" width="1100" height="733" loading="lazy" decoding="async" alt="Petra and David, forehead to forehead"><span class="folio">Pl. 05</span></div>
-        <figcaption class="cap"><b>Pl. 05</b> — Petra &amp; David, forehead to forehead.</figcaption></div></figure>
-    </div>
-  </div>
+<section class="moment m-p" aria-labelledby="p">
+  <div class="when"><span>Engaged</span><h2 id="p">The portraits</h2></div>
+  <figure class="a"><div class="ph"><img src="assets-v2/web/home-12.webp" width="760" height="1139" loading="lazy" decoding="async" alt="A couple embracing under the weathered stone arches of a mission"></div><figcaption>Under the mission arches, San Antonio.</figcaption></figure>
+  <figure class="b"><div class="ph" style="--d:.15s"><img src="assets-v2/web/home-02.webp" width="1100" height="733" loading="lazy" decoding="async" alt="A couple walking together, framed by green leaves"></div><figcaption>Framed in green.</figcaption></figure>
 </section>
 
-<!-- S5 · The proposal, in three acts -->
-<section class="sec story" id="proposal" aria-label="The proposal story">
-  <div class="sec-head rise"><span class="label">Nº 05 — Mark &amp; Dayana's proposal</span><hr></div>
-  <div class="story__intro">
-    <h2 class="disp lines"><span class="line"><span>Not just the wedding.</span></span><span class="line"><span class="it">The question, too.</span></span></h2>
-    <p class="rise">Ivan &amp; Irene photograph proposals from the first hidden ring box to the last tear. Here is one, in three prints.</p>
-  </div>
-  <div class="acts" id="acts">
-    <span class="thread" aria-hidden="true"></span>
-    <div class="act">
-      <span class="act__dot" aria-hidden="true"></span>
-      <figure class="print reveal"><div class="drift" style="--dt:8s"><div class="paper"><img src="assets-v2/web/proposal-01.webp" width="1100" height="733" loading="lazy" decoding="async" alt="He hides the ring box behind her back and signals shh"><span class="folio">Act I</span></div></div></figure>
-      <div class="act__txt rise"><span class="label">Act I</span><h3>He had the ring. She had no idea.</h3></div>
-    </div>
-    <div class="act act--port">
-      <span class="act__dot" aria-hidden="true"></span>
-      <figure class="print reveal"><div class="drift" style="--dt:7s;--dd:-3s"><div class="paper"><img src="assets-v2/web/proposal-06.webp" width="760" height="1140" loading="lazy" decoding="async" alt="Mark down on one knee in front of Dayana"><span class="folio">Act II</span></div></div></figure>
-      <div class="act__txt rise"><span class="label">Act II</span><h3>One knee. One question.</h3></div>
-    </div>
-    <div class="act">
-      <span class="act__dot" aria-hidden="true"></span>
-      <figure class="print reveal"><div class="drift" style="--dt:8.5s;--dd:-2s"><div class="paper"><img src="assets-v2/web/proposal-07.webp" width="1100" height="733" loading="lazy" decoding="async" alt="Letter tiles spelling SHE SAID YES with the engagement ring"><span class="folio">Act III</span></div></div></figure>
-      <div class="act__txt rise"><span class="label">Act III</span><h3>She said yes.</h3></div>
-    </div>
-  </div>
+<!-- Quotes: their public Pixieset testimonials, verbatim as curated in assets-v2/moodboard-v2.md -->
+<section class="moment m-v" aria-labelledby="v">
+  <div class="when"><span>The day</span><h2 id="v">The vows</h2></div>
+  <figure class="a"><div class="ph"><img src="assets-v2/web/home-15.webp" width="760" height="1141" loading="lazy" decoding="async" alt="Salma and Nicholas on their wedding day, veil and tuxedo"></div><figcaption>Salma &amp; Nicholas.</figcaption></figure>
+  <blockquote class="t fade"><p class="words">“They captured our beautiful wedding day, can't recommend them enough… 10/10!”</p><p class="who"><b>Salma &amp; Nicholas</b>, on their Pixieset gallery</p></blockquote>
 </section>
 
-<!-- S6 · Proof (real only: Zola + Google rating; named quotes from their public Pixieset) -->
-<section class="sec proofsec" aria-label="Reviews">
-  <figure class="print reveal" data-p="0.08"><div class="drift" style="--dt:7s"><div class="paper"><img src="assets-v2/web/proposal-05.webp" width="760" height="1140" loading="lazy" decoding="async" alt="An engagement ring resting on a white tulip"></div></div></figure>
-  <div class="sec-head rise"><span class="label">Nº 06 — In their words</span><hr></div>
-  <div class="big">
-    <div class="big__num" data-count="5.0" data-dec="1">5.0</div>
-    <div class="big__side rise">
-      <p class="s1">from <span data-count="70">70</span> reviews<br>on Zola &amp; Google.</p>
-      <p class="s2">Weddings from <b>$999</b> · on Zola</p>
-    </div>
-  </div>
-  <div class="quotes">
-    <blockquote class="rise"><p>“They captured our beautiful wedding day, can't recommend them enough… 10/10!”</p><cite><b>Salma &amp; Nicholas</b>via their Pixieset gallery</cite></blockquote>
-    <blockquote class="rise" style="--rd:.12s"><p>“…every detail we could ever imagine was captured!”</p><cite><b>Kevin &amp; Raquel</b>via their Pixieset gallery</cite></blockquote>
-    <blockquote class="rise" style="--rd:.24s"><p>“The photos came out amazing and perfectly captured the whole vibe of the day.”</p><cite><b>Petra &amp; David</b>via their Pixieset gallery</cite></blockquote>
-  </div>
+<section class="moment m-f" aria-labelledby="f">
+  <div class="when"><span>In between</span><h2 id="f">Forehead to forehead</h2></div>
+  <figure class="a"><div class="ph"><img src="assets-v2/web/home-03.webp" width="1100" height="733" loading="lazy" decoding="async" alt="Petra and David, forehead to forehead, eyes closed"></div><figcaption>Petra &amp; David.</figcaption></figure>
+  <blockquote class="t fade"><p class="words">“The photos came out amazing and perfectly captured the whole vibe of the day.”</p><p class="who"><b>Petra &amp; David</b>, on their Pixieset gallery</p></blockquote>
 </section>
 
-<!-- S7 · Collections (only the published price; everything else is quoted personally) -->
-<section class="sec" id="collections" aria-label="Collections">
-  <div class="ledger">
-    <div class="sec-head rise"><span class="label">Nº 07 — Collections</span><hr></div>
-    <h2 class="disp ledger__title lines"><span class="line"><span>The <span class="it">ledger.</span></span></span></h2>
-    <div class="row rise"><span class="n">I</span><h3>Weddings</h3><span class="v">from <strong>$999</strong></span></div>
-    <div class="row rise" style="--rd:.06s"><span class="n">II</span><h3>Proposals</h3><span class="v">Ask us</span></div>
-    <div class="row rise" style="--rd:.12s"><span class="n">III</span><h3>Engagements</h3><span class="v">Ask us</span></div>
-    <div class="row rise" style="--rd:.18s"><span class="n">IV</span><h3>Maternity &amp; Family</h3><span class="v">Ask us</span></div>
-    <p class="ledger__note rise">Every date is quoted personally by Ivan &amp; Irene.</p>
-  </div>
+<section class="moment m-t" aria-labelledby="t">
+  <div class="when"><span>The reception</span><h2 id="t">The toast</h2></div>
+  <figure class="a"><div class="ph"><img src="assets-v2/web/home-01.webp" width="1500" height="1000" loading="lazy" decoding="async" alt="Kevin and Raquel laughing as they raise their glasses"></div><figcaption>Kevin &amp; Raquel.</figcaption></figure>
+  <blockquote class="t fade"><p class="words">“…every detail we could ever imagine was captured!”</p><p class="who"><b>Kevin &amp; Raquel</b>, on their Pixieset gallery</p></blockquote>
 </section>
 
-<!-- S8 · About. Facts used: Ivan & Irene Cruz, a photographer couple in San Antonio, TX; weddings, proposals,
-     engagements, maternity, family, branding (source: their public Pixieset lifecapturedbyiandi.mypixieset.com,
-     Instagram @lifecapturedbyii and Zola listing, as recorded in assets-v2/moodboard-v2.md, 20/12/2026). -->
-<section class="sec about" aria-label="About Ivan and Irene">
-  <div class="about__grid">
-    <figure class="print reveal" data-p="0.06"><div class="drift" style="--dt:8s;--dd:-2s"><div class="paper"><img src="assets-v2/web/home-15.webp" width="760" height="1141" loading="lazy" decoding="async" alt="Salma and Nicholas on their wedding day"><span class="folio">08</span></div>
-      <figcaption class="cap">Their work, not their portrait: Salma &amp; Nicholas.</figcaption></div></figure>
+<section class="moment m-n" aria-labelledby="n">
+  <div class="when"><span>Late</span><h2 id="n">After dark</h2></div>
+  <figure class="a"><div class="ph"><img src="assets-v2/web/home-13.webp" width="1100" height="733" loading="lazy" decoding="async" alt="A couple at night holding a bouquet of red heart balloons"></div><figcaption>Hearts, after dark.</figcaption></figure>
+  <figure class="b"><div class="ph" style="--d:.15s"><img src="assets-v2/web/home-04.webp" width="760" height="1139" loading="lazy" decoding="async" alt="A man in a tuxedo holds a burning rose toward a woman in a red dress"></div><figcaption>A rose on fire.</figcaption></figure>
+</section>
+
+<section class="also" aria-label="Other sessions">
+  <p class="fade">And the days around it: maternity, family, branding.</p>
+  <figure class="a"><div class="ph"><img src="assets-v2/web/home-09.webp" width="1100" height="733" loading="lazy" decoding="async" alt="A maternity session in a red dress in a field"></div></figure>
+  <figure class="b"><div class="ph" style="--d:.15s"><img src="assets-v2/web/home-06.webp" width="760" height="1139" loading="lazy" decoding="async" alt="A family walking with their toddler in golden backlight"></div></figure>
+</section>
+
+<!-- Your date, in their light: sunset computed with the sunrise equation for San Antonio; nothing about the business invented -->
+<section class="date" id="date" aria-labelledby="dh">
+  <div class="date__in">
     <div>
-      <div class="sec-head rise"><span class="label">Nº 08 — Ivan &amp; Irene</span><hr></div>
-      <h2 class="disp lines"><span class="line"><span>Two shooters,</span></span><span class="line"><span class="it">one story.</span></span></h2>
-      <p class="rise">Ivan &amp; Irene Cruz are a photographer couple based in San Antonio, Texas. They shoot weddings, proposals and engagements in an editorial style, and also maternity, family and branding sessions.</p>
-      <p class="rise">Because there are two of them, your day is covered from two angles at once. A 5.0 across 70 reviews on Zola &amp; Google says the rest.</p>
+      <h2 id="dh">Your date, <em>in their light</em></h2>
+      <p class="lede">Pick the day. We'll show you when the sun goes down in San Antonio that evening, the light Ivan &amp; Irene plan portraits around, and write the message for you.</p>
+      <div class="price fade">
+        <p>Weddings from<b>$999</b></p>
+        <small>Published on Zola. Proposals, engagements, maternity &amp; family are quoted personally by Ivan &amp; Irene.</small>
+      </div>
     </div>
-  </div>
-</section>
-
-<!-- S9 · Inquiry: three steps, composes an Instagram DM (no public phone/WhatsApp exists) -->
-<section class="sec inquiry" id="inquiry" aria-label="Check your date">
-  <div class="inq">
-    <div class="sec-head rise"><span class="label">Nº 09 — Check your date</span><hr></div>
-    <h2 class="disp inq__title lines"><span class="line"><span>Is your date</span></span><span class="line"><span class="it">still open?</span></span></h2>
-    <form id="inq" novalidate>
-      <div class="steps" aria-hidden="true"><span class="on" data-dot="1">01</span>·<span data-dot="2">02</span>·<span data-dot="3">03</span></div>
-      <div class="bar"><i id="bar"></i></div>
-      <fieldset class="step on" data-step="1">
-        <legend>When is the day?</legend>
-        <label class="field"><span class="label">Event date</span><input type="date" id="f-date" name="date"></label>
-        <label class="check"><input type="checkbox" id="f-nodate"> We haven't picked a date yet</label>
-      </fieldset>
-      <fieldset class="step" data-step="2">
-        <legend>Which chapter?</legend>
-        <div class="chips">
-          <div class="chip"><input type="radio" name="kind" id="k1" value="wedding"><label for="k1">Wedding <i>✓</i></label></div>
-          <div class="chip"><input type="radio" name="kind" id="k2" value="proposal"><label for="k2">Proposal <i>✓</i></label></div>
-          <div class="chip"><input type="radio" name="kind" id="k3" value="engagement session"><label for="k3">Engagement <i>✓</i></label></div>
-          <div class="chip"><input type="radio" name="kind" id="k4" value="session"><label for="k4">Other <i>✓</i></label></div>
-        </div>
-      </fieldset>
-      <fieldset class="step" data-step="3">
-        <legend>Where, and who?</legend>
-        <label class="field"><span class="label">Venue or city</span><input type="text" id="f-venue" name="venue" autocomplete="off" placeholder="e.g. Mission San José, San Antonio"></label>
-        <label class="field"><span class="label">Your names</span><input type="text" id="f-names" name="names" autocomplete="off" placeholder="e.g. Ana &amp; Luis"></label>
-      </fieldset>
-      <div class="nav-btns" id="navbtns">
-        <button type="button" class="btn" id="back" disabled>← Back</button>
-        <button type="button" class="btn btn--rose" id="next" disabled>Next →</button>
+    <form id="form" novalidate>
+      <div class="f"><label for="names">Your names</label><input id="names" type="text" autocomplete="off" placeholder="Ana &amp; Luis"></div>
+      <div class="f"><label for="kind">For</label>
+        <select id="kind"><option value="our wedding">a wedding</option><option value="a proposal">a proposal</option><option value="an engagement session">an engagement session</option><option value="a session">something else</option></select></div>
+      <div class="f"><label for="day">The date</label><input id="day" type="date">
+        <label class="check"><input id="nodate" type="checkbox"> We haven't picked one yet</label></div>
+      <div class="light" aria-live="polite">
+        <div class="sky" id="sky"><span class="sun"></span></div>
+        <p id="lightTxt">Choose a date to see that evening's light.</p>
       </div>
-      <div class="result" id="result" aria-live="polite">
-        <p class="q label" style="color:var(--gold);margin-bottom:14px">Your message, ready to send</p>
-        <p class="msg" id="msg"></p>
-        <div class="btns">
-          <button type="button" class="btn" id="copy">Copy message</button>
-          <a class="btn btn--rose" id="dm" href="https://ig.me/m/lifecapturedbyii" target="_blank" rel="noopener">Open Instagram DM →</a>
-        </div>
-        <p class="copied" id="copied" role="status"></p>
-        <p class="howto">Instagram doesn't let a website pre-fill a DM, so copy the message first, then paste it in the chat with @lifecapturedbyii. <button type="button" id="restart" style="background:none;border:0;padding:0;text-decoration:underline;cursor:pointer;font-size:13px;color:inherit">Start over</button></p>
+      <div class="f"><label for="venue">Venue or city</label><input id="venue" type="text" autocomplete="off" placeholder="Mission San José, San Antonio"></div>
+      <p class="msg" id="msg" aria-live="polite"></p>
+      <div class="acts">
+        <button type="button" class="cta" id="copy"><span>Copy message</span><span aria-hidden="true">⧉</span></button>
+        <a class="cta cta--line" id="dm" href="https://ig.me/m/lifecapturedbyii" target="_blank" rel="noopener"><span>Open Instagram DM</span><span aria-hidden="true">→</span></a>
       </div>
+      <p class="status" id="status" role="status"></p>
+      <p class="howto">Instagram doesn't let a website fill in a DM, so copy the message, then paste it in the chat with @lifecapturedbyii.</p>
     </form>
   </div>
 </section>
 </main>
 
 <footer class="foot">
-  <p class="foot__folio">Nº ∞ <span>—</span> your date here</p>
-  <div class="foot__row">
-    <a class="brand" href="#top" style="border:0">
-      <svg class="mono" viewBox="0 0 40 40" aria-hidden="true" style="color:#F7F3EC">
-        <rect x="4" y="8" width="18" height="24" fill="#B3122E" transform="rotate(-7 13 20)"/>
-        <rect x="16" y="6" width="18" height="24" fill="#16130E" stroke="currentColor" stroke-width="1.2" transform="rotate(5 25 18)"/>
-        <text class="amp" x="20" y="29" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-style="italic" font-size="22" fill="#B08D57">&amp;</text>
-      </svg>
-      <span class="brand__name">Life Captured <i>by I&amp;I</i></span>
-    </a>
-    <span>San Antonio, Texas · <a href="https://www.instagram.com/lifecapturedbyii/" target="_blank" rel="noopener">@lifecapturedbyii</a> · <a href="https://lifecapturedbyiandi.mypixieset.com/" target="_blank" rel="noopener">Galleries</a></span>
-    <span style="opacity:.6">Preview by Amity Luna Studio</span>
+  <div class="foot__in">
+    <span>Life Captured by I &amp; I · San Antonio, Texas · <a href="https://www.instagram.com/lifecapturedbyii/" target="_blank" rel="noopener">@lifecapturedbyii</a> · <a href="https://lifecapturedbyiandi.mypixieset.com/" target="_blank" rel="noopener">Galleries</a></span>
+    <span>Unofficial preview concept by Amity Luna Studio</span>
   </div>
 </footer>
 
 <script>
 (function(){
-  var d=document, root=d.documentElement; root.classList.add('js');
-  var nav=d.getElementById('nav'), prog=d.querySelector('.progress');
+  var d=document,root=d.documentElement;root.classList.add('js');
+  var hero=d.getElementById('hero'),veil=d.getElementById('veil'),cloth=d.getElementById('veilCloth'),lace=d.getElementById('veilLace');
+  var handle=d.getElementById('handle'),htxt=d.getElementById('handleTxt');
+  var bandCloth=d.getElementById('bandCloth'),bandLace=d.getElementById('bandLace');
+  var mq=matchMedia('(max-width:820px)');
+  function caps(){d.querySelector('.cap-d').hidden=mq.matches;d.querySelector('.cap-m').hidden=!mq.matches}
+  caps();(mq.addEventListener?mq.addEventListener('change',caps):mq.addListener(caps));
 
-  /* Reveals: IntersectionObserver, with a fallback that shows everything */
-  var targets=[].slice.call(d.querySelectorAll('.reveal,.lines,.rise'));
-  function show(el){el.classList.add('in'); if(el.hasAttribute('data-count-wrap'))0;}
+  /* reveals: one family — a small veil lifting off each photo; text only fades */
+  var els=[].slice.call(d.querySelectorAll('.fade,.ph'));
+  function show(e){e.classList.add('in')}
   if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){show(e.target);io.unobserve(e.target);}})},{rootMargin:'0px 0px -8% 0px',threshold:.08});
-    targets.forEach(function(t){io.observe(t)});
-  } else targets.forEach(show);
-  /* safety net: anything still hidden after a while gets shown when on screen */
-  setInterval(function(){var vh=innerHeight;targets.forEach(function(t){if(!t.classList.contains('in')){var r=t.getBoundingClientRect();if(r.top<vh&&r.bottom>0)show(t)}})},1200);
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){show(e.target);io.unobserve(e.target)}})},{rootMargin:'0px 0px -10% 0px'});
+    els.forEach(function(e){io.observe(e)});
+  }else els.forEach(show);
+  setInterval(function(){var vh=innerHeight;els.forEach(function(e){if(!e.classList.contains('in')){var r=e.getBoundingClientRect();if(r.top<vh&&r.bottom>0)show(e)}})},1500);
 
-  /* Count-ups */
-  var counted=false, counts=[].slice.call(d.querySelectorAll('[data-count]'));
-  function runCounts(){
-    if(counted)return;counted=true;
-    counts.forEach(function(el){
-      var to=parseFloat(el.getAttribute('data-count')),dec=+el.getAttribute('data-dec')||0,t0=performance.now(),dur=1800;
-      (function tick(now){var p=Math.min(1,(now-t0)/dur);p=1-Math.pow(1-p,4);el.textContent=(to*p).toFixed(dec);if(p<1)requestAnimationFrame(tick)})(t0);
-    });
+  /* the veil */
+  var lift=0,target=0,dragging=false,startY=0,startL=0,moved=false,manual=false,t0=performance.now(),veilH=1;
+  function hem(w,base,t,amp,scallop){
+    var pts=[],step=Math.max(10,w/70);
+    for(var x=0;x<=w+step;x+=step){
+      var xx=Math.min(x,w);
+      var y=base+Math.sin(xx*.011+t*1.3)*amp+Math.sin(xx*.023-t*.9)*amp*.55+Math.sin(xx*.004+t*.4)*amp*.8;
+      if(scallop)y+=Math.abs(Math.sin(xx*Math.PI/step))*scallop;
+      pts.push(xx.toFixed(1)+'px '+y.toFixed(1)+'px');
+    }
+    return pts;
   }
-
-  /* One rAF: progress bar, nav, hero parallax, per-print parallax, stack shuffle, story thread */
-  var par=[].slice.call(d.querySelectorAll('[data-par]'));
-  var pp=[].slice.call(d.querySelectorAll('[data-p]'));
-  var stacks=[].slice.call(d.querySelectorAll('[data-stack]'));
-  var thread=d.querySelector('.thread'), acts=d.getElementById('acts'), big=d.querySelector('.big');
-  var hero=d.querySelector('.hero');
-  function frame(){
-    var y=scrollY||root.scrollTop, vh=innerHeight, max=root.scrollHeight-vh;
-    prog.style.scale=(max>0?y/max:0)+' 1';
-    nav.classList.toggle('solid',y>hero.offsetHeight-80);
-    if(y<hero.offsetHeight+50) par.forEach(function(l){l.style.transform='translate3d(0,'+(y*parseFloat(l.dataset.par)).toFixed(1)+'px,0)'});
-    pp.forEach(function(el){var r=el.getBoundingClientRect();if(r.bottom<-200||r.top>vh+200)return;var c=r.top+r.height/2-vh/2;el.style.transform='translate3d(0,'+(c*parseFloat(el.dataset.p)).toFixed(1)+'px,0)'});
-    stacks.forEach(function(s){
-      var r=s.getBoundingClientRect(); if(r.bottom<-100||r.top>vh+100)return;
-      var p=Math.max(0,Math.min(1,(vh*.85-r.top)/(vh*.6)));
-      var top=s.querySelector('[data-s=top]'),under=s.querySelector('[data-s=under]');
-      top.style.transform='translate3d('+(24*p).toFixed(2)+'px,'+(-10*p).toFixed(2)+'px,0) rotate('+(2*p).toFixed(3)+'deg)';
-      under.style.transform='translate3d('+(-14*p).toFixed(2)+'px,'+(-8*p).toFixed(2)+'px,0) rotate('+(-1.5*p).toFixed(3)+'deg)';
-    });
-    if(acts){var a=acts.getBoundingClientRect();var q=Math.max(0,Math.min(1,(vh*.6-a.top)/a.height));thread.style.scale='1 '+q.toFixed(4);}
-    if(big&&!counted){var b=big.getBoundingClientRect();if(b.top<vh*.85)runCounts();}
+  function body(pts,w){return 'polygon(0 0,'+w+'px 0,'+pts.slice().reverse().join(',')+')'}
+  function strip(a,b){return 'polygon('+a.join(',')+','+b.slice().reverse().join(',')+')'}
+  function drawVeil(t){
+    var w=veil.clientWidth,h=veil.clientHeight;veilH=h||1;if(!w)return;
+    var base=h*.8-(h*.8-h*.12)*lift, amp=6+10*(1-lift)+4*Math.sin(t*.5);
+    var a=hem(w,base,t,amp,0);
+    cloth.style.clipPath=body(a,w);
+    lace.style.clipPath=strip(hem(w,base-14,t,amp,0),hem(w,base,t,amp,5));
+    handle.style.top=Math.max(92,Math.min(h*.5,base-40))+'px';
+  }
+  function drawBand(t){
+    var w=innerWidth,h=bandCloth.clientHeight,base=h-18,tt=t*.8;
+    bandCloth.style.clipPath=body(hem(w,base,tt,5,0),w);
+    bandLace.style.clipPath=strip(hem(w,base-8,tt,5,0),hem(w,base,tt,5,4));
+  }
+  handle.addEventListener('click',function(){if(moved){moved=false;return}manual=true;target=lift>.5?0:1});
+  function down(e){
+    if(e.pointerType==='touch'&&e.currentTarget===veil)return; /* on touch the handle is the grip, so the photo still scrolls */
+    dragging=true;moved=false;startY=e.clientY;startL=lift;veil.classList.add('dragging');
+    try{e.currentTarget.setPointerCapture(e.pointerId)}catch(_){}
+  }
+  function move(e){
+    if(!dragging)return;var dy=startY-e.clientY;if(Math.abs(dy)>4)moved=true;
+    if(moved){manual=true;lift=target=Math.max(0,Math.min(1,startL+dy/(veilH*.75)))}
+  }
+  function up(){if(!dragging)return;dragging=false;veil.classList.remove('dragging');if(moved)target=lift>.28?1:0}
+  [handle,veil].forEach(function(el){el.addEventListener('pointerdown',down);el.addEventListener('pointermove',move);el.addEventListener('pointerup',up);el.addEventListener('pointercancel',up)});
+  function frame(now){
+    var t=(now-t0)/1000;
+    var sl=Math.max(0,Math.min(1,(scrollY||root.scrollTop)/(hero.offsetHeight*.5)));
+    var goal=manual?target:sl;
+    if(!dragging)lift+=(goal-lift)*.06;
+    var up_=lift>.6;hero.classList.toggle('lifted',up_);
+    var label=up_?'Let the veil fall':'Lift the veil';
+    if(htxt.textContent!==label){htxt.textContent=label;handle.setAttribute('aria-label',label)}
+    drawVeil(t);drawBand(t);
     requestAnimationFrame(frame);
   }
   requestAnimationFrame(frame);
 
-  /* Remove the cover from the a11y tree/pointer after it opens */
-  setTimeout(function(){var c=d.querySelector('.cover');if(c)c.style.display='none'},3200);
-
-  /* Inquiry */
-  var f=d.getElementById('inq'),step=1,next=d.getElementById('next'),back=d.getElementById('back'),bar=d.getElementById('bar');
-  var date=d.getElementById('f-date'),nodate=d.getElementById('f-nodate'),venue=d.getElementById('f-venue'),names=d.getElementById('f-names');
-  var today=new Date();date.min=today.toISOString().slice(0,10);
-  function kind(){var k=f.querySelector('input[name=kind]:checked');return k?k.value:''}
-  function valid(){
-    if(step===1)return !!date.value||nodate.checked;
-    if(step===2)return !!kind();
-    if(step===3)return venue.value.trim().length>1&&names.value.trim().length>1;
+  /* your date, in their light */
+  var f=d.getElementById('form'),names=d.getElementById('names'),kind=d.getElementById('kind'),day=d.getElementById('day'),nodate=d.getElementById('nodate'),venue=d.getElementById('venue');
+  var msg=d.getElementById('msg'),sky=d.getElementById('sky'),lightTxt=d.getElementById('lightTxt'),copy=d.getElementById('copy'),dm=d.getElementById('dm'),status=d.getElementById('status');
+  day.min=new Date().toISOString().slice(0,10);
+  /* sunset in San Antonio (29.4241 N, 98.4936 W): sunrise equation, about ±2 minutes */
+  function sunset(y,m,dd){
+    var r=Math.PI/180,lat=29.4241,lon=-98.4936;
+    var jd=Date.UTC(y,m-1,dd,12)/864e5+2440587.5,n=Math.round(jd-2451545+.0008),js=n-lon/360;
+    var M=(357.5291+.98560028*js)%360,C=1.9148*Math.sin(M*r)+.02*Math.sin(2*M*r)+.0003*Math.sin(3*M*r);
+    var L=(M+C+180+102.9372)%360,jt=2451545+js+.0053*Math.sin(M*r)-.0069*Math.sin(2*L*r);
+    var dec=Math.asin(Math.sin(L*r)*Math.sin(23.4397*r));
+    var cw=(Math.sin(-.833*r)-Math.sin(lat*r)*Math.sin(dec))/(Math.cos(lat*r)*Math.cos(dec));
+    return new Date((jt+Math.acos(cw)/r/360-2440587.5)*864e5);
   }
-  function sync(){
-    [].forEach.call(f.querySelectorAll('.step'),function(s){s.classList.toggle('on',+s.dataset.step===step)});
-    [].forEach.call(f.querySelectorAll('[data-dot]'),function(s){var n=+s.dataset.dot;s.className=n===step?'on':(n<step?'done':'')});
-    bar.style.scale=(step/3)+' 1';
-    back.disabled=step===1; next.disabled=!valid(); next.innerHTML=step===3?'Write my message →':'Next →';
+  window.__sunset=sunset;
+  function hm(dt){return dt.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit',timeZone:'America/Chicago'}).toLowerCase().replace(/\s/,'\u00a0')}
+  function longDate(v){var p=v.split('-');return new Date(+p[0],+p[1]-1,+p[2]).toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'})}
+  function update(){
+    var has=!!day.value&&!nodate.checked,ss='';
+    if(has){
+      var p=day.value.split('-'),s=sunset(+p[0],+p[1],+p[2]);ss=hm(s);
+      lightTxt.innerHTML='On '+longDate(day.value)+', the sun sets in San Antonio at about <b>'+ss+'</b>. Golden hour starts around <b>'+hm(new Date(s.getTime()-36e5))+'</b>.';
+      sky.classList.add('on');
+    }else{
+      sky.classList.remove('on');
+      lightTxt.textContent=nodate.checked?'No date yet. Ivan & Irene can help you pick one around the light.':'Choose a date to see that evening\u2019s light.';
+    }
+    var who=names.value.trim()||'[your names]',where=venue.value.trim()||'[venue]';
+    var t="Hi Ivan & Irene! We're "+who+", and we'd love to check your availability for "+kind.value+(has?' on '+longDate(day.value):" (we haven't picked a date yet)")+" at "+where+".";
+    if(has)t+="\n\nSunset that day is around "+ss+", and we'd love portraits in that light.";
+    t+="\n\nCould you send us more details? Thank you!";
+    msg.textContent=t;
+    var ok=names.value.trim().length>1&&venue.value.trim().length>1&&(has||nodate.checked);
+    copy.setAttribute('aria-disabled',String(!ok));dm.setAttribute('aria-disabled',String(!ok));
+    if(!ok)status.textContent='Add your names, the date and the venue to finish the message.';
+    else if(status.textContent.indexOf('Copied')!==0)status.textContent='';
   }
-  function fmt(v){var p=v.split('-');var dt=new Date(+p[0],+p[1]-1,+p[2]);return dt.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'})}
-  function compose(){
-    var k=kind(), when=nodate.checked||!date.value?"we haven't picked a date yet":'on '+fmt(date.value);
-    var what=k==='session'?'a photo session':'our '+k;
-    return "Hi Ivan & Irene! We're "+names.value.trim()+", and we'd love to check your availability for "+what+", "+when+", at "+venue.value.trim()+".\n\nCould you send us more details? Thank you so much!";
-  }
-  f.addEventListener('input',sync);f.addEventListener('change',function(){if(step===1&&nodate.checked)date.value='';sync()});
-  date.addEventListener('input',function(){if(date.value)nodate.checked=false});
-  next.addEventListener('click',function(){
-    if(!valid())return;
-    if(step<3){step++;sync();var s=f.querySelector('.step.on input');if(s&&s.type!=='radio')s.focus({preventScroll:true});return}
-    d.getElementById('msg').textContent=compose();
-    f.querySelectorAll('.step').forEach(function(s){s.classList.remove('on')});
-    d.getElementById('navbtns').style.display='none';
-    [].forEach.call(f.querySelectorAll('[data-dot]'),function(s){s.className='done'});
-    bar.style.scale='1 1';
-    d.getElementById('result').classList.add('on');
-  });
-  back.addEventListener('click',function(){if(step>1){step--;sync()}});
-  d.getElementById('restart').addEventListener('click',function(){f.reset();step=1;d.getElementById('result').classList.remove('on');d.getElementById('navbtns').style.display='';d.getElementById('copied').textContent='';sync()});
-  d.getElementById('copy').addEventListener('click',function(){
-    var t=d.getElementById('msg').textContent,c=d.getElementById('copied');
-    function ok(){c.textContent='Copied. Now open the DM and paste it.'}
-    function fallback(){var ta=d.createElement('textarea');ta.value=t;ta.style.position='fixed';ta.style.opacity='0';d.body.appendChild(ta);ta.select();try{d.execCommand('copy');ok()}catch(e){c.textContent='Select the message above and copy it.'}d.body.removeChild(ta)}
-    if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(ok,fallback);else fallback();
+  ['input','change'].forEach(function(ev){f.addEventListener(ev,function(e){if(e.target===nodate&&nodate.checked)day.value='';if(e.target===day&&day.value)nodate.checked=false;status.textContent='';update()})});
+  copy.addEventListener('click',function(){
+    if(copy.getAttribute('aria-disabled')==='true')return;
+    var t=msg.textContent;
+    function ok(){status.textContent='Copied. Now open the DM and paste it.'}
+    function fb(){var ta=d.createElement('textarea');ta.value=t;ta.style.position='fixed';ta.style.opacity='0';d.body.appendChild(ta);ta.select();try{d.execCommand('copy');ok()}catch(e){status.textContent='Select the message above and copy it.'}d.body.removeChild(ta)}
+    if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(ok,fb);else fb();
   });
   f.addEventListener('submit',function(e){e.preventDefault()});
-  sync();
+  update();
 })();
 </script>
 </body>
