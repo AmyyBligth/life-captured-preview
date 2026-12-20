@@ -1,0 +1,620 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mark &amp; Dayana · The proposal · A memory site by Life Captured by I &amp; I</title>
+<meta name="description" content="Mark &amp; Dayana's proposal in San Antonio, Texas, photographed by Life Captured by I &amp; I. A sample memory site.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F7F3EC">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F7F3EC'/%3E%3Ctext x='16' y='24' font-family='Georgia' font-style='italic' font-size='24' fill='%23B08D57' text-anchor='middle'%3E%26%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="../assets-v2/web/proposal-02.webp">
+<style>
+/* Mark & Dayana — a memory site. Same family as The Unbound Album (Life Captured by I & I).
+   Rules carried over: photos never scale (transform:none on every img, no scale on any photo wrapper);
+   motion lives on wrappers (translate / rotate) and on clip-path masks. Continuous motion is intentional
+   and there is no prefers-reduced-motion block (client order). Only facts the photos show are stated. */
+:root{
+  --porcelain:#F7F3EC; --ink:#16130E; --rose:#B3122E; --gold:#B08D57; --stone:#E5DCCB;
+  --ink-70:rgba(22,19,14,.7); --ink-12:rgba(22,19,14,.12); --paper:#FFFDF9;
+  --serif:"Cormorant Garamond","Cormorant",Garamond,"Times New Roman",serif;
+  --sans:"Jost","Futura","Century Gothic",system-ui,sans-serif;
+  --pad:clamp(20px,5vw,72px);
+  --expo:cubic-bezier(.16,1,.3,1);
+  --shadow:0 1px 2px rgba(22,19,14,.18),0 18px 40px -14px rgba(22,19,14,.38);
+  --glow:0 0 18px rgba(247,243,236,.92),0 0 3px rgba(247,243,236,.95);
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;overflow-x:clip}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  background:var(--porcelain);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.55;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .09 0 0 0 0 .07 0 0 0 0 .05 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+img{display:block;max-width:100%;height:auto;transform:none!important}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+.label{font-family:var(--sans);font-weight:500;font-size:11px;letter-spacing:.24em;text-transform:uppercase}
+.gold{color:var(--gold)}
+.cap{font-family:var(--sans);font-size:12px;line-height:1.45;color:var(--ink-70);letter-spacing:.02em;margin-top:12px;max-width:36ch}
+.cap b{font-weight:500;color:var(--ink)}
+.disp{font-family:var(--serif);font-weight:300;line-height:.84;letter-spacing:-.02em;margin:0}
+.o{color:transparent;-webkit-text-stroke:1.3px var(--ink);text-shadow:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- The print ---------- */
+.print{position:relative;margin:0}
+.print .drift{animation:drift var(--dt,8s) ease-in-out infinite alternate;animation-delay:var(--dd,0s)}
+.print .paper{position:relative;background:var(--paper);padding:var(--bd,12px);box-shadow:var(--shadow);rotate:var(--r,0deg)}
+.print .paper img{width:100%;background:var(--stone)}
+.print .folio{position:absolute;top:calc(var(--bd,12px)*.25 - 1px);right:var(--bd,12px);font-family:var(--sans);font-size:9px;letter-spacing:.2em;color:var(--gold);line-height:1}
+@keyframes drift{from{translate:0 -6px}to{translate:0 6px}}
+@keyframes sway{from{rotate:-1.2deg}to{rotate:1.2deg}}
+.js .reveal .paper{clip-path:inset(100% -40px -40px -40px);transition:clip-path 1.3s var(--expo) var(--rd,0s)}
+.js .reveal.in .paper{clip-path:inset(-40px -40px -40px -40px)}
+.line{display:block;overflow:hidden;padding-bottom:.1em;margin-bottom:-.1em}
+.line>span{display:inline-block}
+.js .lines .line>span{translate:0 110%;transition:translate 1.2s var(--expo)}
+.js .lines.in .line>span{translate:0 0}
+.js .lines.in .line:nth-child(2)>span{transition-delay:.12s}
+.js .lines.in .line:nth-child(3)>span{transition-delay:.24s}
+.js .lines.in .line:nth-child(4)>span{transition-delay:.36s}
+.js .rise{opacity:0;translate:0 40px;transition:opacity 1s var(--expo),translate 1.1s var(--expo);transition-delay:var(--rd,0s)}
+.js .rise.in{opacity:1;translate:0 0}
+.par{will-change:transform}
+
+/* ---------- Opening veil: the envelope opens on its own ---------- */
+.veil{position:fixed;inset:0;z-index:90;background:var(--ink);color:var(--porcelain);display:grid;place-items:center;text-align:center;
+  animation:veil-open 1.1s var(--expo) 1.9s forwards}
+.veil__in{display:grid;justify-items:center;gap:14px}
+.veil .label{color:var(--gold);opacity:0;animation:fade-up .9s var(--expo) .3s forwards}
+.veil__names{font-family:var(--serif);font-weight:300;font-style:italic;font-size:clamp(40px,7vw,84px);line-height:1;margin:0;clip-path:inset(0 100% 0 0);animation:wipe 1.2s var(--expo) .55s forwards}
+.veil__names i{color:var(--gold)}
+.veil__rule{width:120px;height:1px;background:var(--gold);transform-origin:left;scale:0 1;animation:grow 1s var(--expo) .9s forwards}
+@keyframes wipe{to{clip-path:inset(0 0 0 0)}}
+@keyframes grow{to{scale:1 1}}
+@keyframes fade-up{from{opacity:0;translate:0 14px}to{opacity:1;translate:0 0}}
+@keyframes veil-open{to{clip-path:inset(0 0 100% 0);visibility:hidden}}
+.veil{clip-path:inset(0 0 0 0)}
+
+/* ---------- Top bar ---------- */
+.progress{position:fixed;top:0;left:0;height:2px;width:100%;background:var(--gold);transform-origin:left;scale:0 1;z-index:60}
+.bar{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px var(--pad);transition:background .4s,box-shadow .4s}
+.bar.solid{background:rgba(247,243,236,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 1px 0 var(--ink-12),0 10px 30px -20px rgba(22,19,14,.4)}
+.bar__mark{font-family:var(--serif);font-size:20px;line-height:1;text-decoration:none;white-space:nowrap}
+.bar__mark i{color:var(--gold)}
+.bar nav{display:flex;gap:22px}
+.bar nav a{text-decoration:none;position:relative}
+.bar nav a::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:1px;background:currentColor;scale:0 1;transform-origin:left;transition:scale .5s var(--expo)}
+.bar nav a:hover::after,.bar nav a.on::after{scale:1 1}
+
+/* ---------- S1 Cover ---------- */
+.cover{position:relative;min-height:100svh;padding:clamp(96px,12vh,130px) var(--pad) clamp(70px,9vh,100px);overflow:hidden;display:grid}
+.cover__meta{position:relative;z-index:6;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:baseline}
+.cover__meta .label:first-child{color:var(--gold)}
+.cover__stage{position:relative;min-height:min(78vh,720px);margin-top:10px}
+.cover__stage .print{position:absolute}
+.cv-a{left:34%;top:4%;width:clamp(170px,22vw,320px);--r:-3deg;z-index:2}
+.cv-b{left:56%;top:14%;width:clamp(150px,18vw,265px);--r:3.5deg;z-index:3}
+.cv-c{left:22%;top:50%;width:clamp(190px,24vw,350px);--r:1.5deg;z-index:4}
+.cover__stage .paper{--bd:clamp(8px,1vw,13px)}
+.names{position:absolute;inset:0;z-index:5;pointer-events:none;margin:0}
+.names .n{position:absolute;font-family:var(--serif);font-weight:300;line-height:.8;letter-spacing:-.035em;text-shadow:var(--glow)}
+.names .n1{left:-.04em;top:2%;font-size:clamp(130px,21vw,330px)}
+.names .amp{left:3%;top:40%;font-size:clamp(110px,15vw,240px);font-style:italic;color:var(--gold);text-shadow:none}
+.names .amp>span{animation:amp 6s ease-in-out infinite alternate}
+@keyframes amp{from{translate:0 -10px;rotate:-4deg}to{translate:0 10px;rotate:4deg}}
+.names .n2{right:2%;bottom:6%;font-size:clamp(120px,19vw,300px);font-style:italic}
+.cover__foot{position:relative;z-index:6;display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.cover__lede{font-family:var(--serif);font-style:italic;font-size:clamp(20px,1.9vw,26px);line-height:1.2;max-width:24ch;margin:0}
+.scroll{display:inline-flex;gap:10px;align-items:center;text-decoration:none}
+.scroll .arrow{display:inline-block;animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{0%,100%{translate:0 -2px}50%{translate:0 4px}}
+/* rotating seal */
+.seal{position:absolute;z-index:6;right:calc(var(--pad) + 2vw);top:clamp(110px,15vh,160px);width:clamp(96px,9vw,130px);aspect-ratio:1}
+.seal svg{width:100%;height:100%;animation:spin 22s linear infinite;overflow:visible}
+.seal text{font-family:var(--sans);font-size:9.6px;letter-spacing:.32em;text-transform:uppercase;fill:var(--ink)}
+.seal b{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(30px,3vw,42px);color:var(--gold)}
+@keyframes spin{to{rotate:360deg}}
+
+/* ---------- Ribbon marquee ---------- */
+.ribbon-wrap{overflow:hidden;padding:22px 0;margin:-22px 0;position:relative;z-index:7}
+.ribbon{background:var(--ink);color:var(--porcelain);overflow:hidden;padding:18px 0;rotate:-1.2deg;margin:0 -4vw;position:relative;z-index:7}
+.ribbon__track{display:flex;width:max-content;animation:marquee 38s linear infinite}
+.ribbon span{font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(28px,3.4vw,46px);line-height:1;padding:0 .5em;white-space:nowrap}
+.ribbon span i{color:var(--gold);font-style:normal;font-size:.5em;vertical-align:.4em;padding-left:.9em}
+@keyframes marquee{to{translate:-50% 0}}
+
+/* ---------- Sections ---------- */
+section{position:relative}
+.sec{padding:clamp(90px,12vw,170px) var(--pad)}
+.sec-head{display:flex;align-items:baseline;gap:16px;margin-bottom:clamp(30px,5vw,60px)}
+.sec-head .label{color:var(--gold);white-space:nowrap}
+.sec-head hr{flex:1;border:0;height:1px;background:var(--gold);opacity:.5;margin:0}
+
+/* ---------- S2 The story, three acts ---------- */
+.story{overflow:hidden}
+.story__title{font-size:clamp(64px,10vw,170px);max-width:12ch}
+.story__title em{font-style:italic;color:var(--rose)}
+.story__intro{max-width:46ch;font-size:17px;margin:clamp(18px,3vw,32px) 0 0 clamp(0px,30vw,470px)}
+.acts{position:relative;margin-top:clamp(70px,10vw,150px);display:grid;gap:clamp(110px,14vw,210px)}
+.thread{position:absolute;left:50%;top:0;bottom:0;width:1px;background:var(--gold);transform-origin:top;scale:1 0;opacity:.7}
+.act{position:relative;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));align-items:center;column-gap:clamp(14px,2vw,28px)}
+.act__dot{position:absolute;left:50%;top:-56px;width:11px;height:11px;margin-left:-5px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 6px var(--porcelain);animation:pulse 2.4s ease-in-out infinite;z-index:2}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 6px var(--porcelain),0 0 0 7px rgba(176,141,87,.6)}50%{box-shadow:0 0 0 6px var(--porcelain),0 0 0 18px rgba(176,141,87,0)}}
+.act__stage{position:relative;grid-column:1 / span 7}
+.act__stage .main{position:relative;z-index:2}
+.act__stage .under{position:absolute;z-index:1}
+.act__stage .paper{--bd:clamp(9px,1vw,14px)}
+.act__num{position:absolute;z-index:0;font-family:var(--serif);font-weight:300;font-style:italic;line-height:.7;color:transparent;-webkit-text-stroke:1px var(--gold);font-size:clamp(200px,30vw,460px);pointer-events:none;opacity:.75}
+.act__word{position:absolute;z-index:4;margin:0;font-family:var(--serif);font-weight:300;font-style:italic;line-height:.8;letter-spacing:-.03em;text-shadow:var(--glow);pointer-events:none;white-space:nowrap}
+.act__txt{grid-column:9 / span 4;position:relative;z-index:3}
+.act__txt .label{color:var(--gold)}
+.act__txt h3{font-family:var(--serif);font-weight:300;font-size:clamp(40px,4.6vw,72px);line-height:.95;margin:14px 0 18px}
+.act__txt h3 i{color:var(--rose)}
+.act__txt p{margin:0;max-width:34ch;font-size:16px}
+/* Act I */
+.a1 .main{width:100%;--r:-1.5deg}
+.a1 .under{width:34%;right:-14%;top:-22%;--r:5deg}
+.a1 .act__num{left:-4%;top:-28%}
+.a1 .act__word{left:-1%;bottom:-.32em;font-size:clamp(110px,15vw,240px)}
+/* Act II (mirrored) */
+.a2 .act__stage{grid-column:6 / span 7;display:grid;justify-items:center}
+.a2 .act__txt{grid-column:1 / span 4;grid-row:1;text-align:right;justify-self:end}
+.a2 .act__txt p{margin-left:auto}
+.a2 .main{width:min(64%,430px);--r:1.8deg}
+.a2 .under{width:min(38%,250px);left:-2%;top:16%;--r:-6deg}
+.a2 .act__num{right:-6%;top:-22%}
+.a2 .act__word{right:-4%;bottom:6%;font-size:clamp(96px,12vw,200px);text-align:right}
+.a2 .act__word span{display:block}
+/* Act III */
+.a3 .main{width:100%;--r:1.2deg}
+.a3 .under{width:30%;left:-9%;bottom:-26%;--r:-5deg;z-index:3}
+.a3 .act__num{right:-2%;top:-30%}
+.a3 .act__word{right:-3%;top:-.5em;font-size:clamp(120px,17vw,270px);color:var(--rose);text-shadow:var(--glow)}
+
+/* Neon interlude — the sign that hangs in two of the photographs */
+.neon{position:relative;text-align:center;padding:clamp(40px,6vw,80px) var(--pad);background:var(--ink);color:#fff;margin:clamp(90px,12vw,170px) calc(var(--pad)*-1) 0;overflow:hidden}
+.neon .label{color:var(--gold)}
+.neon__sign{font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(58px,10vw,170px);line-height:.95;margin:18px 0 10px;color:#FFF6F2;
+  text-shadow:0 0 4px #fff,0 0 14px rgba(255,170,190,.9),0 0 34px rgba(230,80,120,.75),0 0 70px rgba(179,18,46,.6);animation:flicker 5.5s linear infinite}
+.neon__sign span{display:inline-block}
+.neon__sign .q{animation:flicker2 3.7s linear infinite}
+@keyframes flicker{0%,18%,22%,62%,64%,100%{opacity:1}20%,63%{opacity:.55}}
+@keyframes flicker2{0%,40%,44%,100%{opacity:1}42%{opacity:.25}}
+.neon p.cap{color:rgba(247,243,236,.7);margin:0 auto}
+
+/* Letter tiles (echo of Act III's photograph) */
+.tiles{position:relative;z-index:5;display:flex;flex-direction:column;align-items:flex-start;gap:clamp(6px,.8vw,10px);margin-top:26px}
+.tiles .w{display:flex;gap:clamp(5px,.6vw,8px)}
+.tiles .w:nth-child(2){margin-left:clamp(26px,3vw,46px)}
+.tiles .w:nth-child(3){margin-left:clamp(10px,1.2vw,18px)}
+.tile{width:clamp(34px,3.4vw,46px);aspect-ratio:1;display:grid;place-items:center;font-family:var(--sans);font-weight:500;font-size:clamp(16px,1.6vw,22px);color:var(--ink);
+  background:linear-gradient(160deg,#F4E9D6,#E2D2B6);box-shadow:inset 0 -2px 0 rgba(22,19,14,.12),0 1px 1px rgba(22,19,14,.2),0 8px 14px -8px rgba(22,19,14,.45);border-radius:3px}
+.tile.ring{background:none;box-shadow:none}
+.tile.ring svg{width:80%;height:80%;overflow:visible}
+.tile>span{display:inline-block}
+.js .tiles .tile{opacity:0;translate:0 -40px;rotate:-14deg;transition:opacity .5s,translate .9s var(--expo),rotate .9s var(--expo);transition-delay:calc(var(--i)*70ms)}
+.js .tiles.in .tile{opacity:1;translate:0 0;rotate:0deg}
+.tiles .tile{animation:sway var(--ts,3s) ease-in-out infinite alternate;animation-delay:calc(var(--i)*-.4s)}
+.tiles .tile.ring svg{animation:glint 2.6s ease-in-out infinite}
+@keyframes glint{0%,100%{filter:drop-shadow(0 0 0 rgba(255,255,255,0))}50%{filter:drop-shadow(0 0 6px rgba(255,236,200,.95))}}
+
+/* ---------- S3 Loose prints ---------- */
+.prints{background:var(--stone);overflow:hidden}
+.prints__head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.prints__title{font-size:clamp(64px,10vw,170px)}
+.prints__title .o{-webkit-text-stroke:1.2px var(--ink)}
+.prints__aside{max-width:34ch;font-size:15px;color:var(--ink-70)}
+.prints__aside .btn{margin-top:14px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 20px;text-decoration:none;font-family:var(--sans);font-weight:500;font-size:11px;letter-spacing:.2em;text-transform:uppercase;border:1px solid var(--ink);cursor:pointer;background:none;color:var(--ink);transition:translate .4s var(--expo),box-shadow .4s,background .3s,color .3s}
+.btn:hover{translate:0 -2px;box-shadow:0 12px 24px -14px rgba(22,19,14,.6);background:var(--ink);color:var(--porcelain)}
+.btn .spin{display:inline-block;animation:spin 6s linear infinite}
+.table{position:relative;height:clamp(900px,84vw,1200px);margin-top:clamp(30px,4vw,50px)}
+.loose{position:absolute;left:var(--x);top:var(--y);width:var(--w);z-index:var(--z,1);touch-action:auto}
+.loose .hand{transition:translate .9s var(--expo),rotate .9s var(--expo);rotate:var(--hr,0deg)}
+.loose.dragging .hand{transition:none}
+.loose button{all:unset;display:block;cursor:grab;width:100%}
+.loose.dragging button{cursor:grabbing}
+.loose button:focus-visible .paper{outline:2px solid var(--rose);outline-offset:4px}
+.loose .paper{--bd:clamp(8px,.9vw,13px)}
+.loose .paper::after{content:"";position:absolute;inset:0;box-shadow:0 30px 50px -20px rgba(22,19,14,.0);transition:box-shadow .4s}
+.loose.dragging .paper{box-shadow:0 2px 4px rgba(22,19,14,.2),0 40px 60px -18px rgba(22,19,14,.55)}
+.loose figcaption{font-family:var(--sans);font-size:11px;letter-spacing:.06em;color:var(--ink-70);margin-top:10px;padding-left:4px}
+.loose figcaption b{color:var(--gold);font-weight:500;letter-spacing:.2em;margin-right:6px}
+.hint{display:flex;gap:10px;align-items:center;margin-top:10px;font-size:12px;letter-spacing:.06em;color:var(--ink-70)}
+.hint i{width:8px;height:8px;border-radius:50%;background:var(--rose);animation:pulse-r 2s ease-out infinite}
+@keyframes pulse-r{0%{box-shadow:0 0 0 0 rgba(179,18,46,.5)}100%{box-shadow:0 0 0 12px rgba(179,18,46,0)}}
+
+/* Lightbox: a print pulled out of the pile. No zoom: a clip-path reveal. */
+.lb{position:fixed;inset:0;z-index:95;background:rgba(22,19,14,.94);color:var(--porcelain);display:none;grid-template-rows:auto 1fr auto;padding:16px var(--pad) 20px}
+.lb.on{display:grid}
+.lb__top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.lb__top .label{color:var(--gold)}
+.lb button{all:unset;cursor:pointer;font-family:var(--sans);font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;padding:12px 6px}
+.lb button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.lb__fig{margin:0;display:grid;place-items:center;min-height:0;padding:14px 0}
+.lb__paper{background:var(--paper);padding:clamp(8px,1vw,14px);box-shadow:0 30px 70px -20px rgba(0,0,0,.7);max-width:100%;max-height:100%;display:flex;rotate:-.6deg}
+.lb__paper img{max-height:calc(100svh - 190px);width:auto;max-width:min(100%,calc(100vw - 2*var(--pad) - 28px));object-fit:contain}
+.lb.on .lb__paper{animation:mask-in .9s var(--expo) both}
+@keyframes mask-in{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0 0 0 0)}}
+.lb__bot{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.lb__cap{font-family:var(--serif);font-style:italic;font-size:clamp(18px,2vw,24px);margin:0;text-align:center;flex:1}
+
+/* ---------- S4 The beginning of everything ---------- */
+.end{position:relative;overflow:hidden;padding:clamp(110px,14vw,200px) var(--pad) clamp(110px,14vw,190px)}
+.end__stage{position:relative;max-width:1200px;margin:0 auto;min-height:clamp(620px,62vw,860px)}
+.end .print{position:absolute}
+.end .e1{width:clamp(200px,27vw,370px);left:50%;margin-left:clamp(-185px,-13.5vw,-100px);top:8%;--r:-2deg;z-index:2}
+.end .e2{width:clamp(220px,30vw,420px);left:2%;top:66%;--r:3deg;z-index:1}
+.end .e3{width:clamp(130px,14vw,200px);right:4%;top:2%;--r:6deg;z-index:1}
+.end .paper{--bd:clamp(9px,1vw,14px)}
+.end__title{position:absolute;inset:0;z-index:4;pointer-events:none;font-size:clamp(76px,11.5vw,190px);text-shadow:var(--glow);display:flex;flex-direction:column;justify-content:center}
+.end__title .line:nth-child(1){padding-left:0}
+.end__title .line:nth-child(2){padding-left:clamp(40px,18vw,300px);font-style:italic}
+.end__title .line:nth-child(3){padding-left:clamp(0px,4vw,60px)}
+.end__title .line:nth-child(4){align-self:flex-end;font-style:italic;color:var(--rose)}
+.end__note{position:relative;z-index:5;max-width:40ch;margin:clamp(40px,5vw,60px) auto 0;text-align:center;font-family:var(--serif);font-style:italic;font-size:clamp(22px,2.2vw,30px);line-height:1.25}
+.end__note .label{display:block;font-style:normal;color:var(--gold);margin-top:18px}
+.heart{display:inline-block;color:var(--rose);animation:beat 1.6s ease-in-out infinite}
+@keyframes beat{0%,100%{translate:0 0;rotate:0deg}30%{translate:0 -3px;rotate:-8deg}60%{translate:0 0;rotate:6deg}}
+
+/* ---------- Footer ---------- */
+.foot{background:var(--ink);color:rgba(247,243,236,.8);padding:26px var(--pad);display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;font-size:12px;letter-spacing:.08em}
+.foot p{margin:0}
+.foot a{text-decoration:none;border-bottom:1px solid rgba(247,243,236,.35)}
+.foot .amp{color:var(--gold);font-family:var(--serif);font-style:italic;font-size:18px;display:inline-block;animation:amp 4s ease-in-out infinite alternate}
+
+/* ---------- Mobile ---------- */
+@media (max-width:820px){
+  .bar nav{display:none}
+  .cover{padding-top:92px}
+  .cover__stage{min-height:max(470px,62svh)}
+  .cv-a{left:30%;top:9%;width:44vw}
+  .cv-b{left:auto;right:1vw;top:22%;width:33vw}
+  .cv-c{left:3vw;top:51%;width:52vw}
+  .names .n1{font-size:30vw;top:0}
+  .names .amp{left:1vw;right:auto;top:27%;font-size:24vw}
+  .names .n2{font-size:25vw;bottom:-2%;right:0}
+  .seal{top:78px;right:var(--pad);width:66px}
+  .seal text{font-size:9.6px}
+  .seal b{font-size:20px}
+  .cover__lede{max-width:20ch;font-size:19px}
+  .story__intro{margin-left:0}
+  .thread{left:8px}
+  .act{grid-template-columns:1fr;row-gap:34px;padding-left:22px}
+  .act__dot{left:8px;top:-40px}
+  .act__stage,.a2 .act__stage{grid-column:1;grid-row:1}
+  .act__txt,.a2 .act__txt{grid-column:1;grid-row:2;text-align:left;justify-self:start}
+  .a2 .act__txt p{margin-left:0}
+  .a1 .under{width:34%;right:-3%;top:-24%}
+  .a1 .act__word{font-size:27vw;bottom:-.36em}
+  .a2 .act__stage{justify-items:end}
+  .a2 .main{width:66%;margin-right:4%}
+  .a2 .under{width:36%;left:0;top:30%}
+  .a2 .act__word{font-size:22vw;right:auto;left:-2%;bottom:-8%;text-align:left}
+  .a3 .act__word{font-size:30vw;right:0;top:-.55em}
+  .a3 .under{width:34%;left:-2%;bottom:-34%}
+  .a3 .act__stage{margin-bottom:24vw}
+  .a3 .tiles{margin-left:38%;margin-top:18px}
+  .act__num{font-size:56vw}
+  .neon__sign{font-size:15vw}
+  .table{height:auto;display:grid;gap:0;padding-bottom:20px}
+  .loose{position:relative;left:auto;top:auto;width:var(--mw,74%);margin-left:var(--ml,0);margin-top:-3vw}
+  .loose:first-child{margin-top:0}
+  .loose button{cursor:pointer}
+  .end__stage{min-height:auto;display:grid;padding-top:10px}
+  .end .print{position:relative;left:auto;right:auto;top:auto;margin:0}
+  .end .e1{width:62%;justify-self:center;grid-row:1}
+  .end .e3{width:34%;justify-self:end;margin-top:-30%;grid-row:2}
+  .end .e2{width:70%;justify-self:start;margin-top:-14%;grid-row:3}
+  .end__title{font-size:17vw;position:absolute;inset:0}
+  .foot{justify-content:center;text-align:center}
+}
+</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+
+<div class="veil" aria-hidden="true">
+  <div class="veil__in">
+    <span class="label">A memory site</span>
+    <p class="veil__names">Mark <i>&amp;</i> Dayana</p>
+    <span class="veil__rule"></span>
+  </div>
+</div>
+
+<header class="bar" id="bar">
+  <a class="bar__mark" href="#top" aria-label="Mark and Dayana, back to the top">M <i>&amp;</i> D</a>
+  <nav aria-label="Sections">
+    <a class="label" href="#act-1">I</a>
+    <a class="label" href="#act-2">II</a>
+    <a class="label" href="#act-3">III</a>
+    <a class="label" href="#prints">The prints</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<!-- S1 · Cover: the couple's names in giant type, crossing the prints -->
+<section class="cover" aria-label="Mark and Dayana">
+  <div class="cover__meta">
+    <span class="label">Nº 01 — The proposal</span>
+    <span class="label">San Antonio, Texas</span>
+  </div>
+
+  <div class="cover__stage">
+    <figure class="print cv-a par" data-p="-0.05"><div class="drift" style="--dt:8s"><div class="paper"><img src="../assets-v2/web/proposal-02.webp" width="760" height="1140" fetchpriority="high" decoding="async" alt="Dayana in a white dress, holding pink tulips under a neon sign that reads Will You Marry Me?"><span class="folio">01</span></div></div></figure>
+    <figure class="print cv-b par" data-p="0.06"><div class="drift" style="--dt:7s;--dd:-3s"><div class="paper"><img src="../assets-v2/web/proposal-03.webp" width="760" height="1140" decoding="async" alt="Mark, in a black cowboy hat, kisses Dayana's hand, the ring on her finger"><span class="folio">02</span></div></div></figure>
+    <figure class="print cv-c par" data-p="0.1"><div class="drift" style="--dt:9s;--dd:-5s"><div class="paper"><img src="../assets-v2/web/proposal-01.webp" width="1100" height="733" decoding="async" alt="Mark hides a ring box behind Dayana's back and signals shh to the camera"><span class="folio">03</span></div></div></figure>
+
+    <h1 class="names">
+      <span class="n n1 lines"><span class="line"><span>Mark</span></span></span>
+      <span class="n amp" aria-hidden="true"><span style="display:inline-block">&amp;</span></span>
+      <span class="sr"> and </span>
+      <span class="n n2 lines"><span class="line"><span>Dayana</span></span></span>
+    </h1>
+  </div>
+
+  <div class="seal" aria-hidden="true">
+    <svg viewBox="0 0 120 120"><defs><path id="circ" d="M60,60 m-48,0 a48,48 0 1,1 96,0 a48,48 0 1,1 -96,0"/></defs>
+      <text><textPath href="#circ">She said yes · Mark &amp; Dayana · </textPath></text></svg>
+    <b>yes</b>
+  </div>
+
+  <div class="cover__foot">
+    <p class="cover__lede rise">The proposal, kept here in three acts and eight prints.</p>
+    <a class="scroll label" href="#story">Begin <span class="arrow" aria-hidden="true">↓</span></a>
+  </div>
+</section>
+
+<div class="ribbon-wrap" aria-hidden="true"><div class="ribbon"><div class="ribbon__track">
+  <span>Shhh<i>✦</i></span><span>one knee<i>✦</i></span><span>she said yes<i>✦</i></span><span>Mark &amp; Dayana<i>✦</i></span>
+  <span>Shhh<i>✦</i></span><span>one knee<i>✦</i></span><span>she said yes<i>✦</i></span><span>Mark &amp; Dayana<i>✦</i></span>
+</div></div></div>
+
+<!-- S2 · The proposal, in three acts -->
+<section class="sec story" id="story" aria-labelledby="story-title">
+  <div class="sec-head rise"><span class="label">Nº 02 — The story</span><hr></div>
+  <h2 class="disp story__title lines" id="story-title"><span class="line"><span>One question,</span></span><span class="line"><span><em>three acts.</em></span></span></h2>
+  <p class="story__intro rise">Told only by what the camera saw. Scroll slowly; the thread follows you.</p>
+
+  <div class="acts" id="acts">
+    <span class="thread" aria-hidden="true"></span>
+
+    <!-- Act I -->
+    <article class="act a1" id="act-1" aria-labelledby="act1-h">
+      <span class="act__dot" aria-hidden="true"></span>
+      <div class="act__stage">
+        <span class="act__num" aria-hidden="true">I</span>
+        <figure class="print under reveal par" data-p="-0.06" style="--rd:.2s"><div class="drift" style="--dt:7s;--dd:-2s"><div class="paper"><img src="../assets-v2/web/proposal-05.webp" width="760" height="1140" loading="lazy" decoding="async" alt="The engagement ring resting on a white tulip"></div></div></figure>
+        <figure class="print main reveal"><div class="drift" style="--dt:8.5s"><div class="paper"><img src="../assets-v2/web/proposal-01.webp" width="1100" height="733" loading="lazy" decoding="async" alt="Under an arch of pink roses, Mark holds a ring box behind Dayana's back and puts a finger to his lips"><span class="folio">Act I</span></div></div></figure>
+        <p class="act__word" aria-hidden="true">Shhh.</p>
+      </div>
+      <div class="act__txt">
+        <span class="label rise">Act I — The secret</span>
+        <h3 class="rise" id="act1-h">A ring box behind <i>her</i> back.</h3>
+        <p class="rise">Under an arch of pink roses he holds her close: the open box in one hand behind her back, a finger to his lips for the camera.</p>
+      </div>
+    </article>
+
+    <!-- Interlude: the neon sign from the photographs -->
+    <div class="neon" aria-labelledby="neon-h">
+      <span class="label rise">In neon, above the roses</span>
+      <p class="neon__sign" id="neon-h"><span>Will you</span> <span>marry me<span class="q">?</span></span></p>
+      <p class="cap">The sign that hangs in prints 02 and 08.</p>
+    </div>
+
+    <!-- Act II -->
+    <article class="act a2" id="act-2" aria-labelledby="act2-h">
+      <span class="act__dot" aria-hidden="true"></span>
+      <div class="act__stage">
+        <span class="act__num" aria-hidden="true">II</span>
+        <figure class="print under reveal par" data-p="0.07" style="--rd:.2s"><div class="drift" style="--dt:7.5s;--dd:-4s"><div class="paper"><img src="../assets-v2/web/proposal-02.webp" width="760" height="1140" loading="lazy" decoding="async" alt="Dayana holding pink tulips under the Will You Marry Me? neon sign"></div></div></figure>
+        <figure class="print main reveal"><div class="drift" style="--dt:8s;--dd:-1s"><div class="paper"><img src="../assets-v2/web/proposal-06.webp" width="760" height="1140" loading="lazy" decoding="async" alt="Mark down on one knee holding up the ring while Dayana covers her face with her hand"><span class="folio">Act II</span></div></div></figure>
+        <p class="act__word" aria-hidden="true"><span>One</span><span class="o">knee.</span></p>
+      </div>
+      <div class="act__txt">
+        <span class="label rise">Act II — The question</span>
+        <h3 class="rise" id="act2-h">Down on <i>one knee.</i></h3>
+        <p class="rise">The ring held out, his hat on, smiling up at her. Pink tulips in one of her hands, the other over her face.</p>
+      </div>
+    </article>
+
+    <!-- Act III -->
+    <article class="act a3" id="act-3" aria-labelledby="act3-h">
+      <span class="act__dot" aria-hidden="true"></span>
+      <div class="act__stage">
+        <span class="act__num" aria-hidden="true">III</span>
+        <figure class="print main reveal"><div class="drift" style="--dt:9s;--dd:-3s"><div class="paper"><img src="../assets-v2/web/proposal-07.webp" width="1100" height="733" loading="lazy" decoding="async" alt="Wooden letter tiles spelling SHE SAID YES on red glitter, the engagement ring in place of the A"><span class="folio">Act III</span></div></div></figure>
+        <figure class="print under reveal par" data-p="-0.07" style="--rd:.25s"><div class="drift" style="--dt:7s;--dd:-5s"><div class="paper"><img src="../assets-v2/web/proposal-03.webp" width="760" height="1140" loading="lazy" decoding="async" alt="Mark kisses Dayana's hand, the ring on her finger"></div></div></figure>
+        <p class="act__word" aria-hidden="true">Yes.</p>
+      </div>
+      <div class="act__txt">
+        <span class="label rise">Act III — The answer</span>
+        <h3 class="rise" id="act3-h">Spelled out, <i>with the ring.</i></h3>
+        <p class="rise">Letter tiles on red glitter. The ring takes the place of a letter.</p>
+        <div class="tiles" role="img" aria-label="Letter tiles: SHE SAID YES">
+          <div class="w"><span class="tile" style="--i:0;--ts:3.1s"><span>S</span></span><span class="tile" style="--i:1;--ts:2.7s"><span>H</span></span><span class="tile" style="--i:2;--ts:3.4s"><span>E</span></span></div>
+          <div class="w"><span class="tile" style="--i:3;--ts:2.9s"><span>S</span></span><span class="tile ring" style="--i:4;--ts:3.6s"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="22" r="11" fill="none" stroke="#B08D57" stroke-width="2.4"/><path d="M16 11 l4 -5 l4 5 l-4 3z" fill="#FFFDF9" stroke="#B08D57" stroke-width="1"/></svg></span><span class="tile" style="--i:5;--ts:3s"><span>I</span></span><span class="tile" style="--i:6;--ts:2.6s"><span>D</span></span></div>
+          <div class="w"><span class="tile" style="--i:7;--ts:3.3s"><span>Y</span></span><span class="tile" style="--i:8;--ts:2.8s"><span>E</span></span><span class="tile" style="--i:9;--ts:3.5s"><span>S</span></span></div>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- S3 · Loose prints: all eight -->
+<section class="sec prints" id="prints" aria-labelledby="prints-title">
+  <div class="sec-head rise"><span class="label">Nº 03 — The prints</span><hr></div>
+  <div class="prints__head">
+    <h2 class="disp prints__title lines" id="prints-title"><span class="line"><span>Eight</span></span><span class="line"><span><i class="o">loose prints.</i></span></span></h2>
+    <div class="prints__aside rise">
+      <p style="margin:0">All eight photographs from the proposal, left loose on the table. <span class="only-desk">Pick one up and move it, or open it to see it whole.</span></p>
+      <button class="btn" type="button" id="shuffle"><span class="spin" aria-hidden="true">✦</span> Shuffle the prints</button>
+      <p class="hint"><i aria-hidden="true"></i><span id="hint-txt">Drag a print · click to open</span></p>
+    </div>
+  </div>
+
+  <div class="table" id="table">
+    <!-- x, y, width (desktop) · mw, ml (mobile) -->
+    <figure class="print loose reveal" style="--x:2%;--y:3%;--w:30%;--z:3;--r:-3deg;--mw:84%;--ml:0" data-i="0"><div class="hand"><div class="drift" style="--dt:8s"><button type="button" aria-label="Open print 01: the secret"><div class="paper"><img src="../assets-v2/web/proposal-01.webp" width="1100" height="733" loading="lazy" decoding="async" alt="Mark hides a ring box behind Dayana's back and signals shh"><span class="folio">01</span></div></button>
+      <figcaption><b>01</b>The secret</figcaption></div></div></figure>
+    <figure class="print loose reveal" style="--x:35%;--y:0%;--w:20%;--z:2;--r:2.5deg;--mw:62%;--ml:34%;--rd:.08s" data-i="1"><div class="hand"><div class="drift" style="--dt:7s;--dd:-2s"><button type="button" aria-label="Open print 02: under the neon"><div class="paper"><img src="../assets-v2/web/proposal-02.webp" width="760" height="1140" loading="lazy" decoding="async" alt="Dayana with pink tulips under the Will You Marry Me? neon sign"><span class="folio">02</span></div></button>
+      <figcaption><b>02</b>Under the neon</figcaption></div></div></figure>
+    <figure class="print loose reveal" style="--x:60%;--y:6%;--w:18%;--z:4;--r:-1.5deg;--mw:58%;--ml:4%;--rd:.16s" data-i="2"><div class="hand"><div class="drift" style="--dt:9s;--dd:-4s"><button type="button" aria-label="Open print 03: his kiss on her hand"><div class="paper"><img src="../assets-v2/web/proposal-03.webp" width="760" height="1140" loading="lazy" decoding="async" alt="Mark kisses Dayana's hand, the ring on her finger"><span class="folio">03</span></div></button>
+      <figcaption><b>03</b>His kiss on her hand</figcaption></div></div></figure>
+    <figure class="print loose reveal" style="--x:80%;--y:16%;--w:19%;--z:2;--r:4deg;--mw:52%;--ml:46%;--rd:.24s" data-i="3"><div class="hand"><div class="drift" style="--dt:7.5s;--dd:-1s"><button type="button" aria-label="Open print 04: the ring on a tulip"><div class="paper"><img src="../assets-v2/web/proposal-05.webp" width="760" height="1140" loading="lazy" decoding="async" alt="The engagement ring resting on a white tulip"><span class="folio">04</span></div></button>
+      <figcaption><b>04</b>The ring, on a tulip</figcaption></div></div></figure>
+    <figure class="print loose reveal" style="--x:8%;--y:42%;--w:22%;--z:5;--r:1.8deg;--mw:66%;--ml:2%" data-i="4"><div class="hand"><div class="drift" style="--dt:8.5s;--dd:-3s"><button type="button" aria-label="Open print 05: one knee"><div class="paper"><img src="../assets-v2/web/proposal-06.webp" width="760" height="1140" loading="lazy" decoding="async" alt="Mark down on one knee holding up the ring, Dayana covering her face"><span class="folio">05</span></div></button>
+      <figcaption><b>05</b>One knee</figcaption></div></div></figure>
+    <figure class="print loose reveal" style="--x:34%;--y:38%;--w:36%;--z:6;--r:-2deg;--mw:92%;--ml:6%;--rd:.08s" data-i="5"><div class="hand"><div class="drift" style="--dt:9.5s;--dd:-6s"><button type="button" aria-label="Open print 06: she said yes"><div class="paper"><img src="../assets-v2/web/proposal-07.webp" width="1100" height="733" loading="lazy" decoding="async" alt="Letter tiles spelling SHE SAID YES on red glitter with the engagement ring"><span class="folio">06</span></div></button>
+      <figcaption><b>06</b>She said yes</figcaption></div></div></figure>
+    <figure class="print loose reveal" style="--x:62%;--y:64%;--w:30%;--z:4;--r:2.2deg;--mw:80%;--ml:18%;--rd:.16s" data-i="6"><div class="hand"><div class="drift" style="--dt:8s;--dd:-2.5s"><button type="button" aria-label="Open print 07: her hand on his shoulder"><div class="paper"><img src="../assets-v2/web/proposal-04.webp" width="1100" height="733" loading="lazy" decoding="async" alt="Dayana's hand on Mark's shoulder in a close embrace, the ring on her finger"><span class="folio">07</span></div></button>
+      <figcaption><b>07</b>Her hand, his shoulder</figcaption></div></div></figure>
+    <figure class="print loose reveal" style="--x:20%;--y:66%;--w:19%;--z:3;--r:-4deg;--mw:60%;--ml:8%;--rd:.24s" data-i="7"><div class="hand"><div class="drift" style="--dt:7s;--dd:-5s"><button type="button" aria-label="Open print 08: behind the tulips"><div class="paper"><img src="../assets-v2/web/proposal-08.webp" width="760" height="1140" loading="lazy" decoding="async" alt="Dayana half hidden behind her bouquet of pink tulips, the neon sign glowing behind her"><span class="folio">08</span></div></button>
+      <figcaption><b>08</b>Behind the tulips</figcaption></div></div></figure>
+  </div>
+</section>
+
+<!-- S4 · Closing -->
+<section class="end" id="end" aria-labelledby="end-title">
+  <div class="sec-head rise"><span class="label">Nº 04 — Coda</span><hr></div>
+  <div class="end__stage">
+    <figure class="print e2 reveal par" data-p="0.06"><div class="drift" style="--dt:8s;--dd:-2s"><div class="paper"><img src="../assets-v2/web/proposal-04.webp" width="1100" height="733" loading="lazy" decoding="async" alt="Dayana's hand on Mark's shoulder, the ring on her finger"></div></div></figure>
+    <figure class="print e1 reveal" style="--rd:.15s"><div class="drift" style="--dt:9s"><div class="paper"><img src="../assets-v2/web/proposal-08.webp" width="760" height="1140" loading="lazy" decoding="async" alt="Dayana half hidden behind her pink tulips, the Will You Marry Me? sign glowing behind her"></div></div></figure>
+    <figure class="print e3 reveal par" data-p="-0.08" style="--rd:.3s"><div class="drift" style="--dt:7s;--dd:-4s"><div class="paper"><img src="../assets-v2/web/proposal-05.webp" width="760" height="1140" loading="lazy" decoding="async" alt="The engagement ring on a white tulip"></div></div></figure>
+    <h2 class="disp end__title lines" id="end-title"><span class="line"><span>The</span></span><span class="line"><span>beginning</span></span><span class="line"><span>of</span></span><span class="line"><span>everything.</span></span></h2>
+  </div>
+  <p class="end__note rise">One question, one answer, and everything after it. <span class="heart" aria-hidden="true">♥</span><span class="label">Mark &amp; Dayana · San Antonio, Texas</span></p>
+</section>
+</main>
+
+<footer class="foot">
+  <p>Photography by Life Captured by I&amp;I · Memory site by Amity Luna Studio</p>
+  <a href="#top" class="label">Back to the top <span class="amp" aria-hidden="true">&amp;</span></a>
+</footer>
+
+<!-- Lightbox -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Print viewer" hidden>
+  <div class="lb__top"><span class="label" id="lb-n">01 / 08</span><button type="button" id="lb-close">Close ✕</button></div>
+  <figure class="lb__fig"><div class="lb__paper" id="lb-paper"><img id="lb-img" alt=""></div></figure>
+  <div class="lb__bot"><button type="button" id="lb-prev">← Prev</button><p class="lb__cap" id="lb-cap"></p><button type="button" id="lb-next">Next →</button></div>
+</div>
+
+<script>
+(function(){
+  var d=document, root=d.documentElement; root.classList.add('js');
+  var bar=d.getElementById('bar'), prog=d.querySelector('.progress');
+
+  /* Reveals */
+  var targets=[].slice.call(d.querySelectorAll('.reveal,.lines,.rise,.tiles'));
+  function show(el){el.classList.add('in')}
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){show(e.target);io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.06});
+    targets.forEach(function(t){io.observe(t)});
+  } else targets.forEach(show);
+  setInterval(function(){var vh=innerHeight;targets.forEach(function(t){if(!t.classList.contains('in')){var r=t.getBoundingClientRect();if(r.top<vh&&r.bottom>0)show(t)}})},1200);
+  setTimeout(function(){d.querySelectorAll('.cover .lines,.cover .rise').forEach(show)},2100);
+  setTimeout(function(){var v=d.querySelector('.veil');if(v)v.style.display='none'},3300);
+
+  /* One rAF loop: progress, bar, parallax, thread, active act */
+  var pp=[].slice.call(d.querySelectorAll('.par'));
+  var thread=d.querySelector('.thread'), acts=d.getElementById('acts');
+  var links=[].slice.call(d.querySelectorAll('.bar nav a'));
+  var secs=links.map(function(a){return d.querySelector(a.getAttribute('href'))});
+  var mob=matchMedia('(max-width:820px)');
+  function frame(){
+    var y=scrollY||root.scrollTop, vh=innerHeight, max=root.scrollHeight-vh;
+    prog.style.scale=(max>0?y/max:0)+' 1';
+    bar.classList.toggle('solid',y>60);
+    pp.forEach(function(el){var r=el.getBoundingClientRect();if(r.bottom<-200||r.top>vh+200)return;var c=r.top+r.height/2-vh/2;var k=parseFloat(el.dataset.p)*(mob.matches?.5:1);el.style.translate='0 '+(c*k).toFixed(1)+'px'});
+    if(acts){var a=acts.getBoundingClientRect();var q=Math.max(0,Math.min(1,(vh*.6-a.top)/a.height));thread.style.scale='1 '+q.toFixed(4)}
+    var cur=-1;secs.forEach(function(s,i){if(s&&s.getBoundingClientRect().top<vh*.5)cur=i});
+    links.forEach(function(l,i){l.classList.toggle('on',i===cur)});
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+
+  /* ---------- Loose prints: drag (mouse/pen), click to open, shuffle ---------- */
+  var table=d.getElementById('table'), loose=[].slice.call(table.querySelectorAll('.loose'));
+  var topZ=20;
+  function canDrag(){return !mob.matches}
+  loose.forEach(function(fig){
+    var hand=fig.querySelector('.hand'), btn=fig.querySelector('button');
+    var sx=0,sy=0,ox=0,oy=0,moved=false,down=false,pid=null;
+    fig._x=0;fig._y=0;
+    btn.addEventListener('pointerdown',function(e){
+      if(!canDrag()||e.pointerType==='touch'||e.button!==0)return;
+      down=true;moved=false;pid=e.pointerId;sx=e.clientX;sy=e.clientY;ox=fig._x;oy=fig._y;
+      btn.setPointerCapture(pid);fig.style.zIndex=++topZ;
+    });
+    btn.addEventListener('pointermove',function(e){
+      if(!down)return;var dx=e.clientX-sx,dy=e.clientY-sy;
+      if(!moved&&Math.hypot(dx,dy)>5){moved=true;fig.classList.add('dragging')}
+      if(!moved)return;
+      /* keep the print on the table */
+      var t=table.getBoundingClientRect(),f=fig.getBoundingClientRect();
+      var baseL=f.left-fig._x, baseT=f.top-fig._y;
+      var nx=Math.max(t.left-baseL+4,Math.min(t.right-baseL-f.width-4,ox+dx));
+      var ny=Math.max(t.top-baseT-20,Math.min(t.bottom-baseT-f.height,oy+dy));
+      fig._x=nx;fig._y=ny;hand.style.translate=nx.toFixed(1)+'px '+ny.toFixed(1)+'px';
+    });
+    function end(){if(!down)return;down=false;fig.classList.remove('dragging');if(pid!==null&&btn.hasPointerCapture(pid))btn.releasePointerCapture(pid)}
+    btn.addEventListener('pointerup',end);btn.addEventListener('pointercancel',end);
+    btn.addEventListener('click',function(e){if(moved){e.preventDefault();moved=false;return}open(+fig.dataset.i,btn)});
+  });
+  d.getElementById('shuffle').addEventListener('click',function(){
+    loose.forEach(function(fig){
+      var hand=fig.querySelector('.hand');
+      if(mob.matches){fig._x=0;fig._y=0;hand.style.translate='';}
+      else{
+        var t=table.getBoundingClientRect(),f=fig.getBoundingClientRect();
+        var baseL=f.left-fig._x, baseT=f.top-fig._y;
+        var nx=(t.left-baseL+8)+Math.random()*(t.width-f.width-16), ny=(t.top-baseT)+Math.random()*(t.height-f.height-10);
+        fig._x=nx;fig._y=ny;hand.style.translate=nx.toFixed(1)+'px '+ny.toFixed(1)+'px';
+      }
+      hand.style.setProperty('--hr',(Math.random()*14-7).toFixed(2)+'deg');
+      fig.style.zIndex=Math.ceil(Math.random()*8);
+    });
+  });
+  function hint(){d.getElementById('hint-txt').textContent=mob.matches?'Tap a print to open it':'Drag a print · click to open';[].forEach.call(d.querySelectorAll('.only-desk'),function(s){s.style.display=mob.matches?'none':''})}
+  hint();(mob.addEventListener?mob.addEventListener('change',hint):mob.addListener(hint));
+  /* back to the layout when crossing the breakpoint */
+  (mob.addEventListener?mob.addEventListener('change',reset):mob.addListener(reset));
+  function reset(){loose.forEach(function(f){f._x=0;f._y=0;f.querySelector('.hand').style.translate=''})}
+
+  /* ---------- Lightbox ---------- */
+  var full=['01','02','03','05','06','07','04','08'];
+  var caps=['The secret','Under the neon','His kiss on her hand','The ring, on a tulip','One knee','She said yes','Her hand, his shoulder','Behind the tulips'];
+  var lb=d.getElementById('lb'),img=d.getElementById('lb-img'),cap=d.getElementById('lb-cap'),num=d.getElementById('lb-n'),paper=d.getElementById('lb-paper');
+  var idx=0,opener=null;
+  function load(i){
+    idx=(i+8)%8;var src=loose[idx].querySelector('img');
+    img.src='../assets-v2/proposal/proposal-'+full[idx]+'.jpg';img.alt=src.alt;
+    img.width=src.width;img.height=src.height;
+    cap.textContent=caps[idx];num.textContent=('0'+(idx+1))+' / 08';
+    paper.style.animation='none';void paper.offsetWidth;paper.style.animation='';
+  }
+  function open(i,from){opener=from;load(i);lb.hidden=false;lb.classList.add('on');d.body.style.overflow='hidden';d.getElementById('lb-close').focus()}
+  function close(){lb.classList.remove('on');lb.hidden=true;d.body.style.overflow='';if(opener)opener.focus()}
+  d.getElementById('lb-close').addEventListener('click',close);
+  d.getElementById('lb-prev').addEventListener('click',function(){load(idx-1)});
+  d.getElementById('lb-next').addEventListener('click',function(){load(idx+1)});
+  lb.addEventListener('click',function(e){if(e.target===lb||e.target.classList.contains('lb__fig'))close()});
+  d.addEventListener('keydown',function(e){
+    if(lb.hidden)return;
+    if(e.key==='Escape')close();else if(e.key==='ArrowRight')load(idx+1);else if(e.key==='ArrowLeft')load(idx-1);
+    else if(e.key==='Tab'){var f=[].slice.call(lb.querySelectorAll('button')),a=d.activeElement,k=f.indexOf(a);
+      if(e.shiftKey&&k<=0){e.preventDefault();f[f.length-1].focus()}else if(!e.shiftKey&&k===f.length-1){e.preventDefault();f[0].focus()}}
+  });
+  var tx=null;lb.addEventListener('touchstart',function(e){tx=e.touches[0].clientX},{passive:true});
+  lb.addEventListener('touchend',function(e){if(tx===null)return;var dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>50)load(idx+(dx<0?1:-1));tx=null});
+})();
+</script>
+</body>
+</html>
